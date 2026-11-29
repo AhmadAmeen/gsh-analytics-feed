@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:50:09.468Z",
+  "generatedAt": "2026-11-29T23:44:35.465Z",
   "rows": [
     {
       "page": "/history/silk-road/",
@@ -30,12 +30,12 @@
     },
     {
       "page": "/blog/eu5-army-composition/",
-      "sessions": "197",
-      "activeUsers": "162",
-      "avgSessionDurationSec": "118.82913223857868",
-      "userEngagementDurationSec": "12546",
-      "engagedSessions": "125",
-      "pageViews": "198"
+      "sessions": "199",
+      "activeUsers": "164",
+      "avgSessionDurationSec": "117.71162694974873",
+      "userEngagementDurationSec": "12547",
+      "engagedSessions": "126",
+      "pageViews": "200"
     },
     {
       "page": "/blog/eu5-most-profitable-buildings/",
@@ -48,12 +48,12 @@
     },
     {
       "page": "/",
-      "sessions": "199",
-      "activeUsers": "175",
-      "avgSessionDurationSec": "65.436446989949758",
-      "userEngagementDurationSec": "8655",
-      "engagedSessions": "66",
-      "pageViews": "229"
+      "sessions": "201",
+      "activeUsers": "176",
+      "avgSessionDurationSec": "64.886821597014929",
+      "userEngagementDurationSec": "9081",
+      "engagedSessions": "67",
+      "pageViews": "231"
     },
     {
       "page": "/blog/eu5-new-players-path/",
@@ -86,55 +86,55 @@
       "page": "/blog/eu5-subjects-guide/",
       "sessions": "85",
       "activeUsers": "70",
-      "avgSessionDurationSec": "193.42667787058821",
+      "avgSessionDurationSec": "193.42667787058826",
       "userEngagementDurationSec": "7109",
       "engagedSessions": "49",
       "pageViews": "84"
     },
     {
       "page": "/blog/eu5-naval-warfare/",
-      "sessions": "123",
-      "activeUsers": "70",
-      "avgSessionDurationSec": "93.407012902439021",
-      "userEngagementDurationSec": "6730",
-      "engagedSessions": "40",
-      "pageViews": "111"
+      "sessions": "124",
+      "activeUsers": "71",
+      "avgSessionDurationSec": "93.615920620967742",
+      "userEngagementDurationSec": "6844",
+      "engagedSessions": "41",
+      "pageViews": "112"
     },
     {
       "page": "/blog/ck3-dlc-guide/",
-      "sessions": "115",
-      "activeUsers": "98",
-      "avgSessionDurationSec": "137.22761412173912",
-      "userEngagementDurationSec": "5681",
+      "sessions": "119",
+      "activeUsers": "101",
+      "avgSessionDurationSec": "132.63851352941177",
+      "userEngagementDurationSec": "5682",
       "engagedSessions": "54",
-      "pageViews": "111"
+      "pageViews": "115"
     },
     {
       "page": "/blog/eu4-government-reforms/",
-      "sessions": "109",
-      "activeUsers": "88",
-      "avgSessionDurationSec": "94.531625",
-      "userEngagementDurationSec": "4219",
+      "sessions": "112",
+      "activeUsers": "90",
+      "avgSessionDurationSec": "91.9995279017857",
+      "userEngagementDurationSec": "4240",
       "engagedSessions": "44",
-      "pageViews": "104"
+      "pageViews": "107"
     },
     {
       "page": "/blog/eu5-economy-basics/",
-      "sessions": "74",
-      "activeUsers": "51",
-      "avgSessionDurationSec": "94.179397418918924",
+      "sessions": "75",
+      "activeUsers": "52",
+      "avgSessionDurationSec": "92.92367212",
       "userEngagementDurationSec": "4048",
       "engagedSessions": "44",
       "pageViews": "73"
     },
     {
       "page": "/blog/eu5-trade-guide/",
-      "sessions": "95",
-      "activeUsers": "58",
-      "avgSessionDurationSec": "103.76879337894739",
-      "userEngagementDurationSec": "3908",
-      "engagedSessions": "49",
-      "pageViews": "88"
+      "sessions": "98",
+      "activeUsers": "61",
+      "avgSessionDurationSec": "102.83491996938776",
+      "userEngagementDurationSec": "3962",
+      "engagedSessions": "51",
+      "pageViews": "91"
     },
     {
       "page": "/blog/eu5-estates-guide/",
@@ -147,12 +147,12 @@
     },
     {
       "page": "/blog/eu5-1-4-trade-tariffs-economy/",
-      "sessions": "88",
-      "activeUsers": "80",
-      "avgSessionDurationSec": "104.59162326136362",
-      "userEngagementDurationSec": "3635",
-      "engagedSessions": "53",
-      "pageViews": "89"
+      "sessions": "90",
+      "activeUsers": "82",
+      "avgSessionDurationSec": "105.11398559999999",
+      "userEngagementDurationSec": "3695",
+      "engagedSessions": "55",
+      "pageViews": "92"
     },
     {
       "page": "/blog/best-eu5-starting-nation/",
@@ -174,12 +174,12 @@
     },
     {
       "page": "/blog/eu5-government-types-explained/",
-      "sessions": "28",
-      "activeUsers": "28",
-      "avgSessionDurationSec": "121.27936060714286",
-      "userEngagementDurationSec": "2867",
+      "sessions": "29",
+      "activeUsers": "29",
+      "avgSessionDurationSec": "117.27836327586208",
+      "userEngagementDurationSec": "2868",
       "engagedSessions": "17",
-      "pageViews": "30"
+      "pageViews": "31"
     },
     {
       "page": "/blog/eu5-loans-government-bonds/",
@@ -201,12 +201,12 @@
     },
     {
       "page": "/blog/eu5-pop-system/",
-      "sessions": "87",
+      "sessions": "88",
       "activeUsers": "41",
-      "avgSessionDurationSec": "129.81776147126436",
+      "avgSessionDurationSec": "128.34255963636363",
       "userEngagementDurationSec": "2400",
       "engagedSessions": "30",
-      "pageViews": "93"
+      "pageViews": "94"
     },
     {
       "page": "/tools/eu4-trade-map/",
@@ -218,6 +218,15 @@
       "pageViews": "64"
     },
     {
+      "page": "/blog/ck3-silk-and-silver-merchants/",
+      "sessions": "87",
+      "activeUsers": "82",
+      "avgSessionDurationSec": "73.371074540229884",
+      "userEngagementDurationSec": "2329",
+      "engagedSessions": "33",
+      "pageViews": "85"
+    },
+    {
       "page": "/blog/eu5-combat-explained/",
       "sessions": "28",
       "activeUsers": "25",
@@ -225,15 +234,6 @@
       "userEngagementDurationSec": "2305",
       "engagedSessions": "15",
       "pageViews": "29"
-    },
-    {
-      "page": "/blog/ck3-silk-and-silver-merchants/",
-      "sessions": "84",
-      "activeUsers": "80",
-      "avgSessionDurationSec": "75.658435916666662",
-      "userEngagementDurationSec": "2277",
-      "engagedSessions": "32",
-      "pageViews": "83"
     },
     {
       "page": "/tools/eu5-army-simulator/",
@@ -248,7 +248,7 @@
       "page": "/category/eu5/",
       "sessions": "102",
       "activeUsers": "76",
-      "avgSessionDurationSec": "52.267333382352952",
+      "avgSessionDurationSec": "52.267333382352938",
       "userEngagementDurationSec": "2143",
       "engagedSessions": "84",
       "pageViews": "136"
@@ -273,21 +273,21 @@
     },
     {
       "page": "/blog/ck3-best-starting-character/",
-      "sessions": "65",
-      "activeUsers": "59",
-      "avgSessionDurationSec": "52.321698046153848",
-      "userEngagementDurationSec": "1835",
-      "engagedSessions": "25",
-      "pageViews": "63"
+      "sessions": "70",
+      "activeUsers": "63",
+      "avgSessionDurationSec": "48.7943917",
+      "userEngagementDurationSec": "1858",
+      "engagedSessions": "26",
+      "pageViews": "69"
     },
     {
       "page": "/blog/ck3-china-guide-mandate-of-heaven/",
-      "sessions": "37",
-      "activeUsers": "33",
-      "avgSessionDurationSec": "105.3549942972973",
+      "sessions": "38",
+      "activeUsers": "34",
+      "avgSessionDurationSec": "102.58249444736843",
       "userEngagementDurationSec": "1609",
       "engagedSessions": "13",
-      "pageViews": "36"
+      "pageViews": "37"
     },
     {
       "page": "/tools/eu5-siege-simulator/",
@@ -327,29 +327,38 @@
     },
     {
       "page": "/blog/eu5-update-1-4-rio-salado/",
-      "sessions": "45",
-      "activeUsers": "44",
-      "avgSessionDurationSec": "114.61372706666666",
-      "userEngagementDurationSec": "807",
-      "engagedSessions": "27",
-      "pageViews": "48"
+      "sessions": "46",
+      "activeUsers": "45",
+      "avgSessionDurationSec": "112.34805334782607",
+      "userEngagementDurationSec": "812",
+      "engagedSessions": "28",
+      "pageViews": "49"
+    },
+    {
+      "page": "/blog/eu5-tariffs-guide/",
+      "sessions": "30",
+      "activeUsers": "26",
+      "avgSessionDurationSec": "47.126381366666671",
+      "userEngagementDurationSec": "690",
+      "engagedSessions": "10",
+      "pageViews": "29"
     },
     {
       "page": "/blog/eu5-1-4-combat-siege-changes/",
-      "sessions": "13",
-      "activeUsers": "12",
-      "avgSessionDurationSec": "111.03666392307693",
+      "sessions": "14",
+      "activeUsers": "13",
+      "avgSessionDurationSec": "103.4207192857143",
       "userEngagementDurationSec": "655",
       "engagedSessions": "10",
-      "pageViews": "14"
+      "pageViews": "15"
     },
     {
       "page": "/blog/eu5-societal-values-explained/",
       "sessions": "19",
       "activeUsers": "16",
-      "avgSessionDurationSec": "101.35360084210527",
+      "avgSessionDurationSec": "121.16337589473684",
       "userEngagementDurationSec": "647",
-      "engagedSessions": "12",
+      "engagedSessions": "13",
       "pageViews": "18"
     },
     {
@@ -408,12 +417,12 @@
     },
     {
       "page": "/blog/eu5-achievements-guide/",
-      "sessions": "19",
-      "activeUsers": "18",
-      "avgSessionDurationSec": "114.54355431578949",
+      "sessions": "20",
+      "activeUsers": "19",
+      "avgSessionDurationSec": "108.81637659999998",
       "userEngagementDurationSec": "535",
       "engagedSessions": "7",
-      "pageViews": "21"
+      "pageViews": "22"
     },
     {
       "page": "/blog/eu5-unrest-estates/",
@@ -434,22 +443,13 @@
       "pageViews": "29"
     },
     {
-      "page": "/blog/eu5-tariffs-guide/",
-      "sessions": "28",
-      "activeUsers": "24",
-      "avgSessionDurationSec": "43.145108607142852",
-      "userEngagementDurationSec": "500",
-      "engagedSessions": "8",
-      "pageViews": "27"
-    },
-    {
       "page": "/blog/eu5-1-4-cardinals-crusades-religious-orders/",
-      "sessions": "39",
+      "sessions": "40",
       "activeUsers": "33",
-      "avgSessionDurationSec": "17.622937128205127",
+      "avgSessionDurationSec": "17.1823637",
       "userEngagementDurationSec": "495",
       "engagedSessions": "20",
-      "pageViews": "35"
+      "pageViews": "36"
     }
   ]
 }
