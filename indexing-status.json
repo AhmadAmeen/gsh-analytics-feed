@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T23:45:18.981Z",
-  "checked": 110,
+  "generatedAt": "2026-11-30T17:57:32.464Z",
+  "checked": 111,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 110,
+  "errors": 111,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -30,6 +30,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/best-eu4-mods-2026/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/best-eu5-mods-1-4/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },

@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-11-29T23:44:35.928Z",
+  "generatedAt": "2026-11-30T17:56:39.429Z",
   "rows": [
     {
       "channel": "Organic Search",
-      "sessions": "1363",
-      "engagedSessions": "737",
-      "engagementRate": "0.5407190022010272",
-      "avgSessionDurationSec": "174.43179254658841"
+      "sessions": "1285",
+      "engagedSessions": "690",
+      "engagementRate": "0.53696498054474706",
+      "avgSessionDurationSec": "176.98856165680937"
     },
     {
       "channel": "Direct",
-      "sessions": "1163",
-      "engagedSessions": "151",
-      "engagementRate": "0.12983662940670679",
-      "avgSessionDurationSec": "71.022514077386077"
+      "sessions": "1151",
+      "engagedSessions": "150",
+      "engagementRate": "0.13032145960034752",
+      "avgSessionDurationSec": "71.655420082536921"
     },
     {
       "channel": "Organic Social",
-      "sessions": "244",
-      "engagedSessions": "81",
-      "engagementRate": "0.33196721311475408",
-      "avgSessionDurationSec": "57.3411229795082"
+      "sessions": "250",
+      "engagedSessions": "82",
+      "engagementRate": "0.328",
+      "avgSessionDurationSec": "56.147607504"
     },
     {
       "channel": "AI Assistant",
       "sessions": "94",
       "engagedSessions": "42",
       "engagementRate": "0.44680851063829785",
-      "avgSessionDurationSec": "190.33635298936173"
+      "avgSessionDurationSec": "191.60604660638302"
     },
     {
       "channel": "Referral",
-      "sessions": "47",
-      "engagedSessions": "18",
-      "engagementRate": "0.38297872340425532",
-      "avgSessionDurationSec": "234.67000531914894"
+      "sessions": "49",
+      "engagedSessions": "19",
+      "engagementRate": "0.38775510204081631",
+      "avgSessionDurationSec": "225.60963408163269"
     },
     {
       "channel": "Unassigned",
-      "sessions": "16",
+      "sessions": "15",
       "engagedSessions": "3",
-      "engagementRate": "0.1875",
-      "avgSessionDurationSec": "160.5411581875"
+      "engagementRate": "0.2",
+      "avgSessionDurationSec": "171.24390206666669"
     },
     {
       "channel": "Organic Video",
-      "sessions": "10",
-      "engagedSessions": "6",
-      "engagementRate": "0.6",
-      "avgSessionDurationSec": "142.00924709999998"
+      "sessions": "11",
+      "engagedSessions": "7",
+      "engagementRate": "0.63636363636363635",
+      "avgSessionDurationSec": "131.40915999999999"
     }
   ]
 }
