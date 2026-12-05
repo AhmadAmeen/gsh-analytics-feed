@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T00:40:58.893Z",
+  "generatedAt": "2026-12-05T14:58:13.318Z",
   "rows": [
     {
       "landingPage": "/",
-      "sessions": "122",
-      "activeUsers": "109",
-      "avgSessionDurationSec": "111.11206447540984",
-      "engagementRate": "0.21311475409836064",
-      "pageViews": "173"
+      "sessions": "116",
+      "activeUsers": "103",
+      "avgSessionDurationSec": "116.83446869827586",
+      "engagementRate": "0.22413793103448276",
+      "pageViews": "167"
     },
     {
       "landingPage": "/blog/eu5-naval-warfare",
@@ -27,25 +27,25 @@
     },
     {
       "landingPage": "/tools/eu4-trade-map",
-      "sessions": "36",
-      "activeUsers": "30",
-      "avgSessionDurationSec": "61.543004277777783",
-      "engagementRate": "0.61111111111111116",
-      "pageViews": "43"
+      "sessions": "37",
+      "activeUsers": "31",
+      "avgSessionDurationSec": "59.879679837837841",
+      "engagementRate": "0.59459459459459463",
+      "pageViews": "44"
     },
     {
       "landingPage": "/blog/ck3-silk-and-silver-republics",
-      "sessions": "34",
-      "activeUsers": "34",
-      "avgSessionDurationSec": "1.6482997352941178",
-      "engagementRate": "0.029411764705882353",
-      "pageViews": "35"
+      "sessions": "35",
+      "activeUsers": "35",
+      "avgSessionDurationSec": "1.6012054571428571",
+      "engagementRate": "0.028571428571428571",
+      "pageViews": "36"
     },
     {
       "landingPage": "/blog/ck3-dlc-guide",
       "sessions": "31",
       "activeUsers": "31",
-      "avgSessionDurationSec": "19.502248516129033",
+      "avgSessionDurationSec": "19.761369451612904",
       "engagementRate": "0.16129032258064516",
       "pageViews": "32"
     },
@@ -59,19 +59,19 @@
     },
     {
       "landingPage": "/blog/eu5-most-profitable-buildings",
-      "sessions": "28",
-      "activeUsers": "28",
-      "avgSessionDurationSec": "93.444286785714283",
-      "engagementRate": "0.21428571428571427",
-      "pageViews": "30"
+      "sessions": "29",
+      "activeUsers": "29",
+      "avgSessionDurationSec": "90.486698",
+      "engagementRate": "0.20689655172413793",
+      "pageViews": "31"
     },
     {
       "landingPage": "/blog/eu5-army-composition",
-      "sessions": "27",
-      "activeUsers": "27",
-      "avgSessionDurationSec": "14.875789370370368",
-      "engagementRate": "0.22222222222222221",
-      "pageViews": "35"
+      "sessions": "28",
+      "activeUsers": "28",
+      "avgSessionDurationSec": "14.344511178571427",
+      "engagementRate": "0.21428571428571427",
+      "pageViews": "36"
     },
     {
       "landingPage": "/blog/ck3-best-starting-character",
@@ -91,11 +91,11 @@
     },
     {
       "landingPage": "/blog/eu5-1-4-trade-tariffs-economy",
-      "sessions": "22",
-      "activeUsers": "22",
-      "avgSessionDurationSec": "66.369861863636359",
-      "engagementRate": "0.13636363636363635",
-      "pageViews": "31"
+      "sessions": "23",
+      "activeUsers": "23",
+      "avgSessionDurationSec": "63.484215695652168",
+      "engagementRate": "0.13043478260869565",
+      "pageViews": "32"
     },
     {
       "landingPage": "/blog/eu5-patch-1-4-rio-salado-patch-notes",
@@ -107,11 +107,11 @@
     },
     {
       "landingPage": "/blog/ck3-intrigue-guide",
-      "sessions": "21",
-      "activeUsers": "21",
-      "avgSessionDurationSec": "2.8051515238095237",
-      "engagementRate": "0.047619047619047616",
-      "pageViews": "21"
+      "sessions": "20",
+      "activeUsers": "20",
+      "avgSessionDurationSec": "2.9454091",
+      "engagementRate": "0.05",
+      "pageViews": "20"
     },
     {
       "landingPage": "/blog/ck3-china-guide-mandate-of-heaven",
@@ -130,6 +130,14 @@
       "pageViews": "19"
     },
     {
+      "landingPage": "/blog/ck3-how-to-play-merchant-silk-and-silver",
+      "sessions": "18",
+      "activeUsers": "18",
+      "avgSessionDurationSec": "3.1038188888888891",
+      "engagementRate": "0.16666666666666666",
+      "pageViews": "18"
+    },
+    {
       "landingPage": "/blog/ck3-republic-doge-guide",
       "sessions": "18",
       "activeUsers": "18",
@@ -138,20 +146,20 @@
       "pageViews": "18"
     },
     {
-      "landingPage": "/blog/ck3-how-to-play-merchant-silk-and-silver",
-      "sessions": "17",
-      "activeUsers": "17",
-      "avgSessionDurationSec": "2.9859485294117647",
-      "engagementRate": "0.17647058823529413",
-      "pageViews": "17"
-    },
-    {
       "landingPage": "/blog/ck3-silk-and-silver-launch-day",
       "sessions": "17",
       "activeUsers": "17",
       "avgSessionDurationSec": "3.1248920588235296",
       "engagementRate": "0",
       "pageViews": "17"
+    },
+    {
+      "landingPage": "/blog/ck3-silk-and-silver-preview",
+      "sessions": "17",
+      "activeUsers": "17",
+      "avgSessionDurationSec": "5.1989547058823522",
+      "engagementRate": "0.11764705882352941",
+      "pageViews": "18"
     },
     {
       "landingPage": "/blog/ck3-update-1-21-free-vs-paid",
@@ -178,12 +186,12 @@
       "pageViews": "16"
     },
     {
-      "landingPage": "/blog/ck3-silk-and-silver-preview",
+      "landingPage": "/blog/eu5-cabinet-courtiers-explained",
       "sessions": "16",
       "activeUsers": "16",
-      "avgSessionDurationSec": "5.5238893749999995",
-      "engagementRate": "0.125",
-      "pageViews": "17"
+      "avgSessionDurationSec": "4.0332976875",
+      "engagementRate": "0",
+      "pageViews": "16"
     },
     {
       "landingPage": "/blog/eu5-new-players-path",
@@ -194,12 +202,12 @@
       "pageViews": "22"
     },
     {
-      "landingPage": "/blog/eu5-cabinet-courtiers-explained",
+      "landingPage": "/blog/eu5-political-influence",
       "sessions": "15",
       "activeUsers": "15",
-      "avgSessionDurationSec": "3.7450241333333332",
-      "engagementRate": "0",
-      "pageViews": "15"
+      "avgSessionDurationSec": "185.35409586666665",
+      "engagementRate": "0.2",
+      "pageViews": "20"
     },
     {
       "landingPage": "/blog/eu5-tariffs-guide",
@@ -232,14 +240,6 @@
       "avgSessionDurationSec": "108.89408957142857",
       "engagementRate": "0.14285714285714285",
       "pageViews": "17"
-    },
-    {
-      "landingPage": "/blog/eu5-political-influence",
-      "sessions": "14",
-      "activeUsers": "14",
-      "avgSessionDurationSec": "198.27567614285712",
-      "engagementRate": "0.21428571428571427",
-      "pageViews": "19"
     }
   ]
 }
