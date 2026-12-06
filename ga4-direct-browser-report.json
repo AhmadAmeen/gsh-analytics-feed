@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-05T23:52:10.494Z",
+  "generatedAt": "2026-12-06T14:57:31.077Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1264",
-      "activeUsers": "1165",
-      "avgSessionDurationSec": "46.106212747626579",
-      "engagedSessions": "132",
-      "engagementRate": "0.10443037974683544"
+      "sessions": "1290",
+      "activeUsers": "1192",
+      "avgSessionDurationSec": "45.280983594573641",
+      "engagedSessions": "133",
+      "engagementRate": "0.10310077519379846"
     },
     {
       "browser": "Safari",
-      "sessions": "53",
-      "activeUsers": "48",
-      "avgSessionDurationSec": "112.1783323773585",
+      "sessions": "52",
+      "activeUsers": "47",
+      "avgSessionDurationSec": "114.335608",
       "engagedSessions": "19",
-      "engagementRate": "0.35849056603773582"
+      "engagementRate": "0.36538461538461536"
     },
     {
       "browser": "Edge",
-      "sessions": "31",
-      "activeUsers": "19",
-      "avgSessionDurationSec": "544.3692575161291",
+      "sessions": "32",
+      "activeUsers": "21",
+      "avgSessionDurationSec": "527.35771821875",
       "engagedSessions": "17",
-      "engagementRate": "0.54838709677419351"
+      "engagementRate": "0.53125"
     },
     {
       "browser": "Firefox",
@@ -53,22 +53,22 @@
       "browser": "Opera",
       "sessions": "5",
       "activeUsers": "4",
-      "avgSessionDurationSec": "84.4081288",
+      "avgSessionDurationSec": "84.7936322",
       "engagedSessions": "2",
       "engagementRate": "0.4"
     },
     {
       "browser": "Samsung Internet",
-      "sessions": "4",
-      "activeUsers": "4",
-      "avgSessionDurationSec": "179.41422275",
+      "sessions": "3",
+      "activeUsers": "3",
+      "avgSessionDurationSec": "239.21896366666667",
       "engagedSessions": "3",
-      "engagementRate": "0.75"
+      "engagementRate": "1"
     },
     {
       "browser": "Safari (in-app)",
-      "sessions": "3",
-      "activeUsers": "3",
+      "sessions": "2",
+      "activeUsers": "2",
       "avgSessionDurationSec": "0",
       "engagedSessions": "0",
       "engagementRate": "0"
