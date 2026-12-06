@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T14:57:30.390Z",
+  "generatedAt": "2026-12-06T23:57:48.749Z",
   "rows": [
     {
       "landingPage": "/",
-      "sessions": "121",
-      "activeUsers": "109",
-      "avgSessionDurationSec": "112.12370594214876",
-      "engagementRate": "0.2231404958677686",
-      "pageViews": "174"
+      "sessions": "125",
+      "activeUsers": "113",
+      "avgSessionDurationSec": "111.83160638399998",
+      "engagementRate": "0.224",
+      "pageViews": "178"
     },
     {
       "landingPage": "/blog/eu5-naval-warfare",
@@ -51,11 +51,11 @@
     },
     {
       "landingPage": "/blog/eu4-government-reforms",
-      "sessions": "30",
-      "activeUsers": "29",
-      "avgSessionDurationSec": "3.9243655",
-      "engagementRate": "0.1",
-      "pageViews": "31"
+      "sessions": "31",
+      "activeUsers": "30",
+      "avgSessionDurationSec": "3.9981295806451609",
+      "engagementRate": "0.0967741935483871",
+      "pageViews": "32"
     },
     {
       "landingPage": "/blog/eu5-most-profitable-buildings",
@@ -74,6 +74,14 @@
       "pageViews": "35"
     },
     {
+      "landingPage": "/blog/eu5-patch-1-4-rio-salado-patch-notes",
+      "sessions": "27",
+      "activeUsers": "27",
+      "avgSessionDurationSec": "8.0273402592592582",
+      "engagementRate": "0.1111111111111111",
+      "pageViews": "32"
+    },
+    {
       "landingPage": "/blog/ck3-best-starting-character",
       "sessions": "26",
       "activeUsers": "26",
@@ -82,20 +90,20 @@
       "pageViews": "27"
     },
     {
-      "landingPage": "/blog/eu5-patch-1-4-rio-salado-patch-notes",
-      "sessions": "25",
-      "activeUsers": "25",
-      "avgSessionDurationSec": "4.44213936",
-      "engagementRate": "0.08",
-      "pageViews": "26"
-    },
-    {
       "landingPage": "(not set)",
       "sessions": "24",
       "activeUsers": "12",
       "avgSessionDurationSec": "149.90362033333332",
       "engagementRate": "0.20833333333333334",
       "pageViews": "0"
+    },
+    {
+      "landingPage": "/blog/ck3-intrigue-guide",
+      "sessions": "23",
+      "activeUsers": "23",
+      "avgSessionDurationSec": "3.25006",
+      "engagementRate": "0.043478260869565216",
+      "pageViews": "23"
     },
     {
       "landingPage": "/blog/eu5-1-4-trade-tariffs-economy",
@@ -112,14 +120,6 @@
       "avgSessionDurationSec": "4.4175856818181822",
       "engagementRate": "0.045454545454545456",
       "pageViews": "22"
-    },
-    {
-      "landingPage": "/blog/ck3-intrigue-guide",
-      "sessions": "21",
-      "activeUsers": "21",
-      "avgSessionDurationSec": "3.0848936666666669",
-      "engagementRate": "0.047619047619047616",
-      "pageViews": "21"
     },
     {
       "landingPage": "/blog/ck3-china-guide-mandate-of-heaven",
@@ -210,6 +210,14 @@
       "pageViews": "17"
     },
     {
+      "landingPage": "/blog/ck3-renown-prestige-guide",
+      "sessions": "15",
+      "activeUsers": "15",
+      "avgSessionDurationSec": "5.1148370666666665",
+      "engagementRate": "0.066666666666666666",
+      "pageViews": "15"
+    },
+    {
       "landingPage": "/blog/eu4-custom-nation-guide",
       "sessions": "15",
       "activeUsers": "15",
@@ -226,20 +234,12 @@
       "pageViews": "15"
     },
     {
-      "landingPage": "/blog/eu5-political-influence",
+      "landingPage": "/blog/eu5-economy-basics",
       "sessions": "15",
       "activeUsers": "15",
-      "avgSessionDurationSec": "185.35409586666665",
-      "engagementRate": "0.2",
-      "pageViews": "20"
-    },
-    {
-      "landingPage": "/blog/eu5-update-1-4-rio-salado",
-      "sessions": "15",
-      "activeUsers": "15",
-      "avgSessionDurationSec": "6.3018388",
-      "engagementRate": "0.26666666666666666",
-      "pageViews": "16"
+      "avgSessionDurationSec": "55.188126266666664",
+      "engagementRate": "0.066666666666666666",
+      "pageViews": "18"
     }
   ]
 }
