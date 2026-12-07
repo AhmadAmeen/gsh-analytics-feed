@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-06T23:57:48.749Z",
+  "generatedAt": "2026-12-07T18:00:21.228Z",
   "rows": [
     {
       "landingPage": "/",
-      "sessions": "125",
-      "activeUsers": "113",
-      "avgSessionDurationSec": "111.83160638399998",
-      "engagementRate": "0.224",
-      "pageViews": "178"
-    },
-    {
-      "landingPage": "/blog/eu5-naval-warfare",
-      "sessions": "56",
-      "activeUsers": "22",
-      "avgSessionDurationSec": "149.59408482142857",
-      "engagementRate": "0.10714285714285714",
-      "pageViews": "69"
+      "sessions": "121",
+      "activeUsers": "112",
+      "avgSessionDurationSec": "85.301865314049579",
+      "engagementRate": "0.21487603305785125",
+      "pageViews": "172"
     },
     {
       "landingPage": "/blog/ck3-silk-and-silver-merchants",
@@ -26,12 +18,20 @@
       "pageViews": "54"
     },
     {
+      "landingPage": "/blog/eu5-naval-warfare",
+      "sessions": "52",
+      "activeUsers": "18",
+      "avgSessionDurationSec": "94.502164096153834",
+      "engagementRate": "0.076923076923076927",
+      "pageViews": "60"
+    },
+    {
       "landingPage": "/tools/eu4-trade-map",
-      "sessions": "37",
+      "sessions": "36",
       "activeUsers": "31",
-      "avgSessionDurationSec": "61.293649783783778",
-      "engagementRate": "0.6216216216216216",
-      "pageViews": "44"
+      "avgSessionDurationSec": "51.073647111111114",
+      "engagementRate": "0.61111111111111116",
+      "pageViews": "43"
     },
     {
       "landingPage": "/blog/ck3-silk-and-silver-republics",
@@ -43,19 +43,19 @@
     },
     {
       "landingPage": "/blog/ck3-dlc-guide",
-      "sessions": "32",
+      "sessions": "33",
       "activeUsers": "32",
-      "avgSessionDurationSec": "19.330161843750002",
-      "engagementRate": "0.15625",
-      "pageViews": "33"
+      "avgSessionDurationSec": "19.080596515151516",
+      "engagementRate": "0.15151515151515152",
+      "pageViews": "34"
     },
     {
       "landingPage": "/blog/eu4-government-reforms",
-      "sessions": "31",
+      "sessions": "30",
       "activeUsers": "30",
-      "avgSessionDurationSec": "3.9981295806451609",
-      "engagementRate": "0.0967741935483871",
-      "pageViews": "32"
+      "avgSessionDurationSec": "4.1314005666666667",
+      "engagementRate": "0.1",
+      "pageViews": "31"
     },
     {
       "landingPage": "/blog/eu5-most-profitable-buildings",
@@ -64,14 +64,6 @@
       "avgSessionDurationSec": "87.719787033333333",
       "engagementRate": "0.2",
       "pageViews": "32"
-    },
-    {
-      "landingPage": "/blog/eu5-army-composition",
-      "sessions": "27",
-      "activeUsers": "27",
-      "avgSessionDurationSec": "14.875789370370368",
-      "engagementRate": "0.22222222222222221",
-      "pageViews": "35"
     },
     {
       "landingPage": "/blog/eu5-patch-1-4-rio-salado-patch-notes",
@@ -90,11 +82,27 @@
       "pageViews": "27"
     },
     {
-      "landingPage": "(not set)",
+      "landingPage": "/blog/eu5-1-4-trade-tariffs-economy",
       "sessions": "24",
-      "activeUsers": "12",
-      "avgSessionDurationSec": "149.90362033333332",
-      "engagementRate": "0.20833333333333334",
+      "activeUsers": "24",
+      "avgSessionDurationSec": "44.09274979166667",
+      "engagementRate": "0.083333333333333329",
+      "pageViews": "33"
+    },
+    {
+      "landingPage": "/blog/eu5-army-composition",
+      "sessions": "24",
+      "activeUsers": "24",
+      "avgSessionDurationSec": "16.735263041666666",
+      "engagementRate": "0.25",
+      "pageViews": "32"
+    },
+    {
+      "landingPage": "(not set)",
+      "sessions": "23",
+      "activeUsers": "11",
+      "avgSessionDurationSec": "156.42116904347824",
+      "engagementRate": "0.21739130434782608",
       "pageViews": "0"
     },
     {
@@ -106,20 +114,20 @@
       "pageViews": "23"
     },
     {
-      "landingPage": "/blog/eu5-1-4-trade-tariffs-economy",
-      "sessions": "23",
-      "activeUsers": "23",
-      "avgSessionDurationSec": "63.484215695652168",
-      "engagementRate": "0.13043478260869565",
-      "pageViews": "32"
+      "landingPage": "/blog/ck3-succession-laws",
+      "sessions": "21",
+      "activeUsers": "21",
+      "avgSessionDurationSec": "4.6279469047619051",
+      "engagementRate": "0.047619047619047616",
+      "pageViews": "21"
     },
     {
-      "landingPage": "/blog/ck3-succession-laws",
-      "sessions": "22",
-      "activeUsers": "22",
-      "avgSessionDurationSec": "4.4175856818181822",
-      "engagementRate": "0.045454545454545456",
-      "pageViews": "22"
+      "landingPage": "/blog/eu5-trade-guide",
+      "sessions": "20",
+      "activeUsers": "20",
+      "avgSessionDurationSec": "2.48904375",
+      "engagementRate": "0",
+      "pageViews": "20"
     },
     {
       "landingPage": "/blog/ck3-china-guide-mandate-of-heaven",
@@ -128,6 +136,14 @@
       "avgSessionDurationSec": "2.734067210526316",
       "engagementRate": "0.052631578947368418",
       "pageViews": "20"
+    },
+    {
+      "landingPage": "/blog/ck3-silk-and-silver-launch-day",
+      "sessions": "19",
+      "activeUsers": "19",
+      "avgSessionDurationSec": "3.3825224210526317",
+      "engagementRate": "0",
+      "pageViews": "19"
     },
     {
       "landingPage": "/blog/ck3-update-1-21-free-vs-paid",
@@ -154,14 +170,6 @@
       "pageViews": "18"
     },
     {
-      "landingPage": "/blog/ck3-silk-and-silver-launch-day",
-      "sessions": "18",
-      "activeUsers": "18",
-      "avgSessionDurationSec": "3.2422889444444447",
-      "engagementRate": "0",
-      "pageViews": "18"
-    },
-    {
       "landingPage": "/blog/ck3-silk-and-silver-preview",
       "sessions": "18",
       "activeUsers": "18",
@@ -170,12 +178,12 @@
       "pageViews": "19"
     },
     {
-      "landingPage": "/blog/eu5-trade-guide",
+      "landingPage": "/blog/eu5-tariffs-guide",
       "sessions": "18",
       "activeUsers": "18",
-      "avgSessionDurationSec": "3.5140089444444444",
+      "avgSessionDurationSec": "2.0013685",
       "engagementRate": "0.055555555555555552",
-      "pageViews": "18"
+      "pageViews": "19"
     },
     {
       "landingPage": "/blog/ck3-merchant-make-gold-guide",
@@ -186,28 +194,12 @@
       "pageViews": "16"
     },
     {
-      "landingPage": "/blog/eu5-cabinet-courtiers-explained",
+      "landingPage": "/category/eu5",
       "sessions": "16",
-      "activeUsers": "16",
-      "avgSessionDurationSec": "4.0332976875",
-      "engagementRate": "0",
-      "pageViews": "16"
-    },
-    {
-      "landingPage": "/blog/eu5-new-players-path",
-      "sessions": "16",
-      "activeUsers": "16",
-      "avgSessionDurationSec": "32.286014125",
+      "activeUsers": "13",
+      "avgSessionDurationSec": "40.437112562500005",
       "engagementRate": "0.1875",
-      "pageViews": "22"
-    },
-    {
-      "landingPage": "/blog/eu5-tariffs-guide",
-      "sessions": "16",
-      "activeUsers": "16",
-      "avgSessionDurationSec": "2.1195904375",
-      "engagementRate": "0.0625",
-      "pageViews": "17"
+      "pageViews": "21"
     },
     {
       "landingPage": "/blog/ck3-renown-prestige-guide",
@@ -218,28 +210,36 @@
       "pageViews": "15"
     },
     {
-      "landingPage": "/blog/eu4-custom-nation-guide",
+      "landingPage": "/blog/eu5-cabinet-courtiers-explained",
       "sessions": "15",
       "activeUsers": "15",
-      "avgSessionDurationSec": "3.8764734",
+      "avgSessionDurationSec": "3.8456565333333335",
       "engagementRate": "0",
       "pageViews": "15"
     },
     {
-      "landingPage": "/blog/eu5-culture-religion-tolerance",
+      "landingPage": "/blog/eu5-political-influence",
       "sessions": "15",
       "activeUsers": "15",
-      "avgSessionDurationSec": "3.2662721333333331",
-      "engagementRate": "0.066666666666666666",
+      "avgSessionDurationSec": "185.35409586666665",
+      "engagementRate": "0.2",
+      "pageViews": "20"
+    },
+    {
+      "landingPage": "/blog/eu5-pop-system",
+      "sessions": "15",
+      "activeUsers": "15",
+      "avgSessionDurationSec": "3.0619802000000003",
+      "engagementRate": "0",
       "pageViews": "15"
     },
     {
-      "landingPage": "/blog/eu5-economy-basics",
+      "landingPage": "/blog/eu5-update-1-4-rio-salado",
       "sessions": "15",
       "activeUsers": "15",
-      "avgSessionDurationSec": "55.188126266666664",
-      "engagementRate": "0.066666666666666666",
-      "pageViews": "18"
+      "avgSessionDurationSec": "6.3018388",
+      "engagementRate": "0.26666666666666666",
+      "pageViews": "16"
     }
   ]
 }

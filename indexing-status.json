@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T23:58:39.961Z",
-  "checked": 114,
+  "generatedAt": "2026-12-07T18:01:10.751Z",
+  "checked": 115,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 114,
+  "errors": 115,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -510,6 +510,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/history/1444/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/history/hundred-years-war/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
