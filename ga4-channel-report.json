@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-08T17:29:47.882Z",
+  "generatedAt": "2026-12-09T03:18:31.456Z",
   "rows": [
     {
       "channel": "Direct",
-      "sessions": "1426",
-      "engagedSessions": "156",
-      "engagementRate": "0.1093969144460028",
-      "avgSessionDurationSec": "52.4351036136045"
+      "sessions": "1450",
+      "engagedSessions": "160",
+      "engagementRate": "0.1103448275862069",
+      "avgSessionDurationSec": "51.728423219310343"
     },
     {
       "channel": "Organic Search",
-      "sessions": "905",
-      "engagedSessions": "459",
-      "engagementRate": "0.507182320441989",
-      "avgSessionDurationSec": "157.10015697127074"
+      "sessions": "917",
+      "engagedSessions": "465",
+      "engagementRate": "0.50708833151581245",
+      "avgSessionDurationSec": "156.62508744929119"
     },
     {
       "channel": "Organic Social",
       "sessions": "289",
       "engagedSessions": "97",
       "engagementRate": "0.33564013840830448",
-      "avgSessionDurationSec": "22.015062162629757"
+      "avgSessionDurationSec": "22.015062162629754"
     },
     {
       "channel": "AI Assistant",
@@ -30,6 +30,13 @@
       "avgSessionDurationSec": "124.10063157142856"
     },
     {
+      "channel": "Unassigned",
+      "sessions": "44",
+      "engagedSessions": "18",
+      "engagementRate": "0.40909090909090912",
+      "avgSessionDurationSec": "108.91646636363636"
+    },
+    {
       "channel": "Referral",
       "sessions": "43",
       "engagedSessions": "16",
@@ -37,18 +44,11 @@
       "avgSessionDurationSec": "193.67554988372092"
     },
     {
-      "channel": "Unassigned",
-      "sessions": "42",
-      "engagedSessions": "18",
-      "engagementRate": "0.42857142857142855",
-      "avgSessionDurationSec": "114.10296476190476"
-    },
-    {
       "channel": "Organic Video",
       "sessions": "14",
       "engagedSessions": "9",
       "engagementRate": "0.6428571428571429",
-      "avgSessionDurationSec": "171.54125385714289"
+      "avgSessionDurationSec": "171.54125385714286"
     }
   ]
 }
