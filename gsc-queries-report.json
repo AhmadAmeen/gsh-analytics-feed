@@ -1,124 +1,92 @@
 {
-  "generatedAt": "2026-12-09T19:47:12.295Z",
+  "generatedAt": "2026-12-10T07:23:34.457Z",
   "totals": {
-    "clicks": 34,
-    "impressions": 2097,
-    "ctr": 0.016213638531235097,
-    "position": 7.863614687649022
+    "clicks": 27,
+    "impressions": 1592,
+    "ctr": 0.016959798994974875,
+    "position": 7.828517587939698
   },
-  "rowCount": 461,
+  "rowCount": 388,
   "rows": [
     {
       "query": "eu5 army composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 8,
-      "impressions": 123,
-      "ctr": 0.06504065040650407,
-      "position": 5.796747967479675
-    },
-    {
-      "query": "eu5 army composition 1.4",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
-      "clicks": 3,
-      "impressions": 36,
-      "ctr": 0.08333333333333333,
-      "position": 3.8055555555555554
+      "impressions": 99,
+      "ctr": 0.08080808080808081,
+      "position": 5.858585858585859
     },
     {
       "query": "eu5 1.4 army meta",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 2,
-      "impressions": 16,
-      "ctr": 0.125,
-      "position": 5.1875
+      "impressions": 15,
+      "ctr": 0.13333333333333333,
+      "position": 5.2
     },
     {
-      "query": "eu5 best army composition",
+      "query": "eu5 army composition 1.4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 2,
-      "impressions": 36,
-      "ctr": 0.05555555555555555,
-      "position": 6.555555555555555
+      "impressions": 27,
+      "ctr": 0.07407407407407407,
+      "position": 3.888888888888889
     },
     {
       "query": "eu5 trade guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
       "clicks": 2,
-      "impressions": 32,
-      "ctr": 0.0625,
-      "position": 7.65625
+      "impressions": 29,
+      "ctr": 0.06896551724137931,
+      "position": 7.620689655172414
     },
     {
       "query": "best army composition eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 0.07142857142857142,
-      "position": 6.285714285714286
-    },
-    {
-      "query": "best custom nation ideas eu4",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-custom-nation-guide/",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "position": 9
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 6.333333333333333
     },
     {
       "query": "best eu4 dlc",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-dlc/",
       "clicks": 1,
-      "impressions": 8,
-      "ctr": 0.125,
-      "position": 5.125
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 4.5
     },
     {
       "query": "ck3 best dlc",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 1,
-      "impressions": 8,
-      "ctr": 0.125,
-      "position": 9
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 8.4
     },
     {
       "query": "crusader kings 3 dlc ranked",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 8
-    },
-    {
-      "query": "eu5 1.4 army composition",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
-      "clicks": 1,
-      "impressions": 42,
-      "ctr": 0.023809523809523808,
-      "position": 4.404761904761905
+      "impressions": 1,
+      "ctr": 1,
+      "position": 6
     },
     {
       "query": "eu5 1.4 guide",
       "page": "https://grand-strategy-hub.pages.dev/blog",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 0.07142857142857142,
-      "position": 7.928571428571429
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 8.25
     },
     {
       "query": "eu5 1.4 guide",
       "page": "https://grand-strategy-hub.pages.dev/category/eu5/",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 7.5
-    },
-    {
-      "query": "eu5 age 5 army composition",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 8.5
+      "impressions": 1,
+      "ctr": 1,
+      "position": 7
     },
     {
       "query": "eu5 army composition guide",
@@ -132,41 +100,33 @@
       "query": "eu5 army meta",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 1,
-      "impressions": 11,
-      "ctr": 0.09090909090909091,
-      "position": 5.7272727272727275
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 5.714285714285714
+    },
+    {
+      "query": "eu5 best army composition",
+      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
+      "clicks": 1,
+      "impressions": 30,
+      "ctr": 0.03333333333333333,
+      "position": 6.6
     },
     {
       "query": "eu5 best army composition 1.4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 0.07142857142857142,
-      "position": 4.285714285714286
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 4.3076923076923075
     },
     {
       "query": "eu5 combat guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 0.16666666666666666,
-      "position": 6.833333333333333
-    },
-    {
-      "query": "eu5 dominion",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-subjects-guide/",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 5
-    },
-    {
-      "query": "eu5 guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-new-players-path/",
-      "clicks": 1,
-      "impressions": 12,
-      "ctr": 0.08333333333333333,
-      "position": 9.916666666666666
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 7
     },
     {
       "query": "eu5 guide 1.4",
@@ -180,9 +140,9 @@
       "query": "eu5 navy composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 1,
-      "impressions": 41,
-      "ctr": 0.024390243902439025,
-      "position": 5.682926829268292
+      "impressions": 39,
+      "ctr": 0.02564102564102564,
+      "position": 5.615384615384615
     },
     {
       "query": "1",
@@ -204,9 +164,9 @@
       "query": "achievements eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 13
+      "position": 16
     },
     {
       "query": "are ck3 dlcs worth it",
@@ -228,9 +188,9 @@
       "query": "army composition eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.230769230769231
+      "position": 6.363636363636363
     },
     {
       "query": "best army comp eu5",
@@ -260,20 +220,12 @@
       "query": "best ck3 dlc",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 16,
       "ctr": 0,
-      "position": 7.333333333333333
+      "position": 7.3125
     },
     {
       "query": "best ck3 dlcs",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 7.2
-    },
-    {
-      "query": "best ck3 expansions",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
       "impressions": 1,
@@ -284,9 +236,9 @@
       "query": "best ck3 starts",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-starting-character/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4.25
+      "position": 4
     },
     {
       "query": "best crusader kings 3 dlc",
@@ -300,15 +252,15 @@
       "query": "best dlc ck3",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 11.666666666666666
+      "position": 11
     },
     {
       "query": "best dlc for crusader kings 3",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
       "position": 10
     },
@@ -324,9 +276,9 @@
       "query": "best employment system eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 5.5
+      "position": 1
     },
     {
       "query": "best eu4 dlcs",
@@ -337,22 +289,6 @@
       "position": 3
     },
     {
-      "query": "best eu4 mods",
-      "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-mods-2026/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "query": "best eu4 mods 2026",
-      "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-mods-2026/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
-    },
-    {
       "query": "best europa universalis 4 dlc",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-dlc/",
       "clicks": 0,
@@ -361,20 +297,12 @@
       "position": 11
     },
     {
-      "query": "best europa universalis 4 mods",
+      "query": "best europa universalis 5 mods 2027",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-mods-2026/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "best europa universalis 5 mods 2027",
-      "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-mods-2026/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 9.5
+      "position": 9
     },
     {
       "query": "best mods eu4",
@@ -473,14 +401,6 @@
       "position": 7
     },
     {
-      "query": "ck2 best religion",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-religion/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
       "query": "ck3 acclamation succession",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
@@ -572,33 +492,25 @@
       "query": "ck3 best start",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-starting-character/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6.833333333333333
-    },
-    {
-      "query": "ck3 best starts",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-starting-character/",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 6
+      "position": 6.25
     },
     {
       "query": "ck3 best succession law",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 5,
       "ctr": 0,
-      "position": 8
+      "position": 8.6
     },
     {
       "query": "ck3 best way to get renown",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 8
+      "position": 7
     },
     {
       "query": "ck3 change faith",
@@ -625,28 +537,12 @@
       "position": 7
     },
     {
-      "query": "ck3 christian faiths",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-religion/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "ck3 christian faiths",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-culture-faith-mechanics/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 20
-    },
-    {
       "query": "ck3 clan succession",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 10.5
+      "position": 11
     },
     {
       "query": "ck3 culture",
@@ -660,17 +556,17 @@
       "query": "ck3 dlc",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 74,
+      "impressions": 61,
       "ctr": 0,
-      "position": 9.432432432432432
+      "position": 9.639344262295081
     },
     {
       "query": "ck3 dlc guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 4
+      "position": 5
     },
     {
       "query": "ck3 dlc list",
@@ -684,9 +580,9 @@
       "query": "ck3 dlc ranked",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 6,
       "ctr": 0,
-      "position": 5.75
+      "position": 6
     },
     {
       "query": "ck3 dlc ranked 2026",
@@ -700,25 +596,17 @@
       "query": "ck3 dlc ranking",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 4
+      "position": 6
     },
     {
       "query": "ck3 dlc tier list",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7.571428571428571
-    },
-    {
-      "query": "ck3 dlc tierlist",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
+      "position": 7
     },
     {
       "query": "ck3 dlc wiki",
@@ -729,28 +617,12 @@
       "position": 9
     },
     {
-      "query": "ck3 dlc worth getting",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
       "query": "ck3 dlcs",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 12,
       "ctr": 0,
-      "position": 8.647058823529413
-    },
-    {
-      "query": "ck3 doc",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 10
+      "position": 8.916666666666668
     },
     {
       "query": "ck3 doctrines",
@@ -767,14 +639,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 15
-    },
-    {
-      "query": "ck3 easiest start",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-starting-character/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
     },
     {
       "query": "ck3 enforced succession",
@@ -804,17 +668,17 @@
       "query": "ck3 expansions",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 12,
       "ctr": 0,
-      "position": 9.857142857142858
+      "position": 9.416666666666666
     },
     {
       "query": "ck3 faith",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-culture-faith-mechanics/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 9,
       "ctr": 0,
-      "position": 8.785714285714285
+      "position": 8.88888888888889
     },
     {
       "query": "ck3 faiths",
@@ -839,14 +703,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 9
-    },
-    {
-      "query": "ck3 gain renown",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
     },
     {
       "query": "ck3 good starts",
@@ -876,33 +732,17 @@
       "query": "ck3 how to get more renown",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "ck3 how to get renown",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 9.5
-    },
-    {
-      "query": "ck3 how to increase renown",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 8
+      "position": 10
     },
     {
       "query": "ck3 inheritance",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10.666666666666666
+      "position": 11
     },
     {
       "query": "ck3 inheritance laws",
@@ -924,9 +764,9 @@
       "query": "ck3 last dlc",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 10
+      "position": 9
     },
     {
       "query": "ck3 latest dlc",
@@ -951,14 +791,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9
-    },
-    {
-      "query": "ck3 mechanics",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-culture-faith-mechanics/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7
     },
     {
       "query": "ck3 most important dlc",
@@ -1025,14 +857,6 @@
       "position": 10.5
     },
     {
-      "query": "ck3 religion doctrines",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-culture-faith-mechanics/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
-    },
-    {
       "query": "ck3 religion guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-culture-faith-mechanics/",
       "clicks": 0,
@@ -1060,9 +884,9 @@
       "query": "ck3 renown",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 5,
       "ctr": 0,
-      "position": 8.7
+      "position": 8.8
     },
     {
       "query": "ck3 scholasticism",
@@ -1140,9 +964,9 @@
       "query": "ck3 succession laws",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 32,
       "ctr": 0,
-      "position": 9.86111111111111
+      "position": 9.71875
     },
     {
       "query": "ck3 succession laws guide",
@@ -1164,9 +988,9 @@
       "query": "ck3 succession types",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 10
+      "position": 11
     },
     {
       "query": "ck3 ultimogeniture",
@@ -1180,17 +1004,9 @@
       "query": "ck3 vs eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-paradox-grand-strategy-game-for-beginners/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.5
-    },
-    {
-      "query": "ck3 which dlc to buy",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 5.5
+      "position": 9.25
     },
     {
       "query": "creditworthiness eu5",
@@ -1204,9 +1020,9 @@
       "query": "crusader kings 3",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-starting-character/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3.6666666666666665
+      "position": 4
     },
     {
       "query": "crusader kings 3",
@@ -1217,36 +1033,12 @@
       "position": 15
     },
     {
-      "query": "crusader kings 3 all dlcs",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 12
-    },
-    {
       "query": "crusader kings 3 best character build",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-starting-character/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 9
-    },
-    {
-      "query": "crusader kings 3 best religion",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-religion/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "crusader kings 3 best start",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-starting-character/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 3
     },
     {
       "query": "crusader kings 3 culture",
@@ -1281,36 +1073,12 @@
       "position": 7
     },
     {
-      "query": "crusader kings 3 dlc worth it",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    },
-    {
       "query": "crusader kings 3 dlcs",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
       "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 9.333333333333334
-    },
-    {
-      "query": "crusader kings 3 essential dlc",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 4
-    },
-    {
-      "query": "crusader kings 3 expansions",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-dlc-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
+      "position": 11
     },
     {
       "query": "crusader kings 3 faith",
@@ -1324,9 +1092,9 @@
       "query": "crusader kings 3 inheritance guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 17.666666666666668
+      "position": 21.5
     },
     {
       "query": "crusader kings 3 multiplayer dlc",
@@ -1364,9 +1132,9 @@
       "query": "crusader kings 3 succession laws",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 8.333333333333332
+      "position": 7.5
     },
     {
       "query": "crusader kings 3 traditions",
@@ -1428,9 +1196,9 @@
       "query": "crusader kings iii grand strategy official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.75
+      "position": 8.333333333333332
     },
     {
       "query": "crusader kings iii grand strategy official website",
@@ -1447,14 +1215,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 8.5
-    },
-    {
-      "query": "custom nation eu4",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-custom-nation-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
     },
     {
       "query": "custom nations",
@@ -1500,25 +1260,17 @@
       "query": "eu 5 army composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 4,
       "ctr": 0,
       "position": 5
-    },
-    {
-      "query": "eu iv",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-custom-nation-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
     },
     {
       "query": "eu iv achievements",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 8.5
+      "position": 9
     },
     {
       "query": "eu navy",
@@ -1537,14 +1289,6 @@
       "position": 11
     },
     {
-      "query": "eu4 achievement guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7
-    },
-    {
       "query": "eu4 achievement list",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
       "clicks": 0,
@@ -1556,25 +1300,9 @@
       "query": "eu4 achievements",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 12,
       "ctr": 0,
-      "position": 9.75
-    },
-    {
-      "query": "eu4 achievements guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "eu4 achievements list",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
+      "position": 9.833333333333334
     },
     {
       "query": "eu4 achievments",
@@ -1596,25 +1324,25 @@
       "query": "eu4 best dlc",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-dlc/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 4.333333333333334
+      "position": 5
     },
     {
       "query": "eu4 best dlcs",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-dlc/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.5
+      "position": 3
     },
     {
       "query": "eu4 best mods",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-mods-2026/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7.666666666666667
+      "position": 8
     },
     {
       "query": "eu4 best navy composition",
@@ -1628,17 +1356,9 @@
       "query": "eu4 best trade nodes",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.5
-    },
-    {
-      "query": "eu4 collect from trade or transfer",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
+      "position": 9.333333333333334
     },
     {
       "query": "eu4 custom nation",
@@ -1668,25 +1388,17 @@
       "query": "eu4 dlc tier list",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-dlc/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.2
+      "position": 7.333333333333333
     },
     {
       "query": "eu4 domestic trade power",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
-    },
-    {
-      "query": "eu4 easy achievements",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
+      "position": 6
     },
     {
       "query": "eu4 end nodes",
@@ -1708,9 +1420,9 @@
       "query": "eu4 expansions",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-dlc/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10.333333333333334
+      "position": 10
     },
     {
       "query": "eu4 fleet composition",
@@ -1719,14 +1431,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 9
-    },
-    {
-      "query": "eu4 from humble origins",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 78.5
     },
     {
       "query": "eu4 fun achievements",
@@ -1820,9 +1524,9 @@
       "query": "eu4 merchants",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 8.25
+      "position": 9
     },
     {
       "query": "eu4 must have dlc",
@@ -1852,17 +1556,9 @@
       "query": "eu4 performance mods",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-mods-2026/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.5
-    },
-    {
-      "query": "eu4 portugal achievements",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8.5
+      "position": 7
     },
     {
       "query": "eu4 steer trade",
@@ -1873,36 +1569,28 @@
       "position": 9
     },
     {
-      "query": "eu4 steer trade or transfer trade power",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
       "query": "eu4 trade",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 9.428571428571429
+      "position": 9.4
     },
     {
       "query": "eu4 trade companies",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 8
+      "position": 8.222222222222221
     },
     {
       "query": "eu4 trade company",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 49,
+      "impressions": 46,
       "ctr": 0,
-      "position": 7.918367346938775
+      "position": 7.934782608695652
     },
     {
       "query": "eu4 trade company regions",
@@ -1916,25 +1604,17 @@
       "query": "eu4 trade company size",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 7.25
+      "position": 7.333333333333333
     },
     {
       "query": "eu4 trade company vs state",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0,
-      "position": 5.333333333333333
-    },
-    {
-      "query": "eu4 trade efficiency",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 8.666666666666668
+      "position": 5.2
     },
     {
       "query": "eu4 trade explained",
@@ -1948,7 +1628,7 @@
       "query": "eu4 trade goods map",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
       "position": 9
     },
@@ -1972,49 +1652,49 @@
       "query": "eu4 trade map",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 24,
       "ctr": 0,
-      "position": 4.258064516129032
+      "position": 4.25
     },
     {
       "query": "eu4 trade node",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9
+      "position": 9.142857142857142
     },
     {
       "query": "eu4 trade node map",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 9,
       "ctr": 0,
-      "position": 4.3076923076923075
+      "position": 4.444444444444445
     },
     {
       "query": "eu4 trade nodes",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 56,
+      "impressions": 40,
       "ctr": 0,
-      "position": 7.214285714285714
+      "position": 7.1
     },
     {
       "query": "eu4 trade nodes map",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 3.857142857142857
+      "position": 3.8
     },
     {
       "query": "eu4 trade power",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.4
+      "position": 9.333333333333334
     },
     {
       "query": "eu4 trade range",
@@ -2036,25 +1716,25 @@
       "query": "eu4 trade regions",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6
+      "position": 8
     },
     {
       "query": "eu4 trade routes",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 4.666666666666666
+      "position": 3
     },
     {
       "query": "eu4 trade steering",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 15,
       "ctr": 0,
-      "position": 9.7
+      "position": 8.866666666666667
     },
     {
       "query": "eu4 trading company",
@@ -2068,9 +1748,9 @@
       "query": "eu4 transfer trade power",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 8.428571428571429
+      "position": 8.333333333333332
     },
     {
       "query": "eu4 transfer trade power vs steer trade",
@@ -2116,17 +1796,25 @@
       "query": "eu5 1.4 army",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 3
+      "position": 5
     },
     {
       "query": "eu5 1.4 army comp",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 12,
       "ctr": 0,
-      "position": 4.45
+      "position": 4.5
+    },
+    {
+      "query": "eu5 1.4 army composition",
+      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 4.515151515151516
     },
     {
       "query": "eu5 1.4 best army composition",
@@ -2137,20 +1825,12 @@
       "position": 4.666666666666666
     },
     {
-      "query": "eu5 1.4 economy",
+      "query": "eu5 1.4 economy guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "eu5 1.4 economy guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 12.5
+      "position": 5
     },
     {
       "query": "eu5 1.4 guide",
@@ -2177,52 +1857,52 @@
       "position": 7
     },
     {
-      "query": "eu5 1.4 trade",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 7.5
-    },
-    {
       "query": "eu5 1.4 trade guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 4.5
+      "position": 4
     },
     {
       "query": "eu5 1.4 trade guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 8.6
+      "position": 9.25
     },
     {
       "query": "eu5 age 4 army composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 7
+      "position": 7.2
+    },
+    {
+      "query": "eu5 age 5 army composition",
+      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.666666666666668
     },
     {
       "query": "eu5 army",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 11,
       "ctr": 0,
-      "position": 8
+      "position": 8.09090909090909
     },
     {
       "query": "eu5 army comp",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 10,
       "ctr": 0,
-      "position": 6.111111111111111
+      "position": 6.4
     },
     {
       "query": "eu5 army comp meta",
@@ -2244,23 +1924,15 @@
       "query": "eu5 army formation",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.5
+      "position": 8
     },
     {
       "query": "eu5 army guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "eu5 army models",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
-      "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 6
     },
@@ -2289,22 +1961,6 @@
       "position": 8
     },
     {
-      "query": "eu5 beginner guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-new-players-path/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "eu5 best army composition 1.3",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
       "query": "eu5 best army template",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
@@ -2316,17 +1972,17 @@
       "query": "eu5 best buildings",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 7
+      "position": 6.2
     },
     {
       "query": "eu5 best navy composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6.5
+      "position": 7
     },
     {
       "query": "eu5 best regulars",
@@ -2348,9 +2004,9 @@
       "query": "eu5 bond",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-loans-government-bonds/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 8
+      "position": 7
     },
     {
       "query": "eu5 bonds",
@@ -2364,9 +2020,9 @@
       "query": "eu5 buildings",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.833333333333333
+      "position": 6.333333333333333
     },
     {
       "query": "eu5 cardinal seat",
@@ -2401,14 +2057,6 @@
       "position": 6
     },
     {
-      "query": "eu5 custom nation",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-custom-nation-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 10
-    },
-    {
       "query": "eu5 custom nations",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-custom-nation-guide/",
       "clicks": 0,
@@ -2425,22 +2073,6 @@
       "position": 8
     },
     {
-      "query": "eu5 dominions",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-subjects-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "query": "eu5 economy 1.4",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
       "query": "eu5 economy guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
       "clicks": 0,
@@ -2455,14 +2087,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8
-    },
-    {
-      "query": "eu5 employment system best",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
     },
     {
       "query": "eu5 expected navy size",
@@ -2505,14 +2129,6 @@
       "position": 7
     },
     {
-      "query": "eu5 goods",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 9
-    },
-    {
       "query": "eu5 government bond",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-loans-government-bonds/",
       "clicks": 0,
@@ -2524,9 +2140,9 @@
       "query": "eu5 government bonds",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-loans-government-bonds/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4.25
+      "position": 5
     },
     {
       "query": "eu5 grand strategy game official website",
@@ -2546,11 +2162,11 @@
     },
     {
       "query": "eu5 guide",
-      "page": "https://grand-strategy-hub.pages.dev/category/eu5/",
+      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-new-players-path/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 9,
       "ctr": 0,
-      "position": 35
+      "position": 10.222222222222221
     },
     {
       "query": "eu5 guide for eu4 players",
@@ -2585,44 +2201,20 @@
       "position": 10
     },
     {
-      "query": "eu5 how does government bond work and differ from regular loan",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-loans-government-bonds/",
-      "clicks": 0,
-      "impressions": 55,
-      "ctr": 0,
-      "position": 8.618181818181817
-    },
-    {
       "query": "eu5 how many ships for maritime presence",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.75
+      "position": 10
     },
     {
       "query": "eu5 how to build a good army",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "eu5 how to gain prestige",
-      "page": "https://grand-strategy-hub.pages.dev/blog/paradox-games-prestige-explained/",
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 8
-    },
-    {
-      "query": "eu5 how to get prestige",
-      "page": "https://grand-strategy-hub.pages.dev/blog/paradox-games-prestige-explained/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
+      "position": 11
     },
     {
       "query": "eu5 how to play",
@@ -2639,14 +2231,6 @@
       "impressions": 6,
       "ctr": 0,
       "position": 10
-    },
-    {
-      "query": "eu5 industry promotion",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8
     },
     {
       "query": "eu5 jihad",
@@ -2668,9 +2252,9 @@
       "query": "eu5 late game army composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 5.333333333333333
     },
     {
       "query": "eu5 light ships",
@@ -2684,25 +2268,17 @@
       "query": "eu5 maritime presence",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 23,
       "ctr": 0,
-      "position": 8.6
-    },
-    {
-      "query": "eu5 maritime presence guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
+      "position": 8.608695652173914
     },
     {
       "query": "eu5 maritime presence how many ships",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.25
+      "position": 8
     },
     {
       "query": "eu5 merchants",
@@ -2724,17 +2300,17 @@
       "query": "eu5 military guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.5
+      "position": 6.333333333333333
     },
     {
       "query": "eu5 military tactics",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.8
+      "position": 8.333333333333332
     },
     {
       "query": "eu5 military units",
@@ -2796,15 +2372,15 @@
       "query": "eu5 navy",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.266666666666666
+      "position": 8.285714285714285
     },
     {
       "query": "eu5 navy guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
       "position": 5
     },
@@ -2812,17 +2388,17 @@
       "query": "eu5 noble private armies",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.285714285714286
+      "position": 9.25
     },
     {
       "query": "eu5 noble private armies",
       "page": "https://grand-strategy-hub.pages.dev/category/eu5/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 5,
       "ctr": 0,
-      "position": 10.1
+      "position": 10.2
     },
     {
       "query": "eu5 noble private army",
@@ -2860,7 +2436,7 @@
       "query": "eu5 pop based countries",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
       "position": 9
     },
@@ -2892,17 +2468,17 @@
       "query": "eu5 pop promotion",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.142857142857142
+      "position": 9.166666666666666
     },
     {
       "query": "eu5 pop satisfaction",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 6,
       "ctr": 0,
-      "position": 8.5
+      "position": 9.333333333333334
     },
     {
       "query": "eu5 pops",
@@ -2913,44 +2489,20 @@
       "position": 6.333333333333333
     },
     {
-      "query": "eu5 prestige",
-      "page": "https://grand-strategy-hub.pages.dev/blog/paradox-games-prestige-explained/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
       "query": "eu5 private armies",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9.25
-    },
-    {
-      "query": "eu5 production chains",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8
+      "position": 9
     },
     {
       "query": "eu5 professional armies",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "query": "eu5 promote industry",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 7.5
     },
     {
       "query": "eu5 push naval",
@@ -2964,33 +2516,25 @@
       "query": "eu5 religious order",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.235294117647059
+      "position": 6.636363636363637
     },
     {
       "query": "eu5 religious orders",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 42,
+      "impressions": 36,
       "ctr": 0,
-      "position": 8.095238095238095
-    },
-    {
-      "query": "eu5 rgo",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
+      "position": 8.083333333333332
     },
     {
       "query": "eu5 ship types",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 6.571428571428571
+      "position": 6.2
     },
     {
       "query": "eu5 ships",
@@ -3004,49 +2548,17 @@
       "query": "eu5 society of pops",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 5.8
-    },
-    {
-      "query": "eu5 starting map",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-new-players-path/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "eu5 starting nations",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-new-players-path/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
+      "position": 5.777777777777778
     },
     {
       "query": "eu5 trade",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 10,
       "ctr": 0,
-      "position": 9.909090909090908
-    },
-    {
-      "query": "eu5 trade 1.4",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "eu5 trade goods",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-most-profitable-buildings/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
+      "position": 10.1
     },
     {
       "query": "eu5 trade orders",
@@ -3089,52 +2601,20 @@
       "position": 10
     },
     {
-      "query": "eu5 vassal vs fiefdom",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-subjects-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
       "query": "eu5 vs ck3",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-paradox-grand-strategy-game-for-beginners/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 11,
       "ctr": 0,
-      "position": 10
+      "position": 9.909090909090908
     },
     {
       "query": "eu5 war galleon",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 7.4
-    },
-    {
-      "query": "europa universalis 4 achievements",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 17
-    },
-    {
-      "query": "europa universalis 4 best mods",
-      "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-mods-2026/",
-      "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
       "position": 7
-    },
-    {
-      "query": "europa universalis 4 mods",
-      "page": "https://grand-strategy-hub.pages.dev/blog/best-eu4-mods-2026/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 63
     },
     {
       "query": "europa universalis 4 trade power",
@@ -3164,9 +2644,9 @@
       "query": "europa universalis 5 vs ck3",
       "page": "https://grand-strategy-hub.pages.dev/blog/best-paradox-grand-strategy-game-for-beginners/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 10.25
+      "position": 10.333333333333334
     },
     {
       "query": "europa universalis grand strategy game official website",
@@ -3175,14 +2655,6 @@
       "impressions": 6,
       "ctr": 0,
       "position": 10
-    },
-    {
-      "query": "europa universalis iv achievements",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 17
     },
     {
       "query": "europa universalis iv grand strategy game official website",
@@ -3236,9 +2708,9 @@
       "query": "fun achievements eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-achievement-guide/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.5
+      "position": 11
     },
     {
       "query": "good ck3 starts",
@@ -3273,28 +2745,12 @@
       "position": 10
     },
     {
-      "query": "how to default",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-loans-government-bonds/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
-    {
       "query": "how to farm renown ck3",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 8
-    },
-    {
-      "query": "how to gain prestige eu5",
-      "page": "https://grand-strategy-hub.pages.dev/blog/paradox-games-prestige-explained/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
     },
     {
       "query": "how to get more renown ck3",
@@ -3308,17 +2764,9 @@
       "query": "how to get renown ck3",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 5.5
-    },
-    {
-      "query": "how to get renown in ck3",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 8
+      "position": 10
     },
     {
       "query": "how to increase trade power eu4",
@@ -3340,7 +2788,7 @@
       "query": "how to spend prestige ck3",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-renown-prestige-guide/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
       "position": 10
     },
@@ -3348,9 +2796,9 @@
       "query": "how to split army eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-army-composition/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 8.25
+      "position": 7
     },
     {
       "query": "i don't have those",
@@ -3369,20 +2817,12 @@
       "position": 11
     },
     {
-      "query": "mandate of heaven ck3",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-china-guide-mandate-of-heaven/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
       "query": "maritime presence eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.166666666666668
+      "position": 8
     },
     {
       "query": "most important ck3 dlc",
@@ -3412,9 +2852,9 @@
       "query": "noble private armies eu5",
       "page": "https://grand-strategy-hub.pages.dev/category/eu5/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9.75
+      "position": 9.5
     },
     {
       "query": "partition succession ck3",
@@ -3428,9 +2868,9 @@
       "query": "pop based countries eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4.75
+      "position": 4.666666666666666
     },
     {
       "query": "professional armies eu5",
@@ -3439,14 +2879,6 @@
       "impressions": 9,
       "ctr": 0,
       "position": 8.11111111111111
-    },
-    {
-      "query": "punic religion ck3",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-culture-faith-mechanics/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 18
     },
     {
       "query": "religion ck3",
@@ -3468,9 +2900,9 @@
       "query": "religious orders eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 7.833333333333333
+      "position": 7.6
     },
     {
       "query": "renown ck3",
@@ -3492,17 +2924,17 @@
       "query": "succession laws ck3",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 10.5
+      "position": 10.666666666666666
     },
     {
       "query": "trade companies eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 8.875
+      "position": 9.142857142857142
     },
     {
       "query": "trade company eu4",
@@ -3524,9 +2956,9 @@
       "query": "trade eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.5
+      "position": 8
     },
     {
       "query": "trade eu5",
@@ -3556,7 +2988,7 @@
       "query": "trade map eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
       "position": 4
     },
@@ -3577,34 +3009,18 @@
       "position": 8
     },
     {
-      "query": "trade node map eu4",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
-    {
-      "query": "trade nodes",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 6
-    },
-    {
       "query": "trade nodes eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 9,
       "ctr": 0,
-      "position": 8
+      "position": 8.11111111111111
     },
     {
       "query": "trade power eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-power-merchants-steering/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
       "position": 8
     },
