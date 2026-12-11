@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T21:43:40.773Z",
-  "checked": 115,
+  "generatedAt": "2026-12-11T08:57:18.922Z",
+  "checked": 116,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 115,
+  "errors": 116,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -530,6 +530,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/newsletter/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/patch-changelog/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
