@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T08:57:18.922Z",
-  "checked": 116,
+  "generatedAt": "2026-12-11T22:44:01.676Z",
+  "checked": 117,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 116,
+  "errors": 117,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -85,6 +85,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/ck3-elder-traits-explained/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/ck3-how-to-become-pope/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
