@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-11T22:43:15.348Z",
+  "generatedAt": "2026-12-12T09:12:18.267Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1398",
-      "activeUsers": "1308",
-      "avgSessionDurationSec": "38.522689393419171",
+      "sessions": "1399",
+      "activeUsers": "1311",
+      "avgSessionDurationSec": "37.527299512508939",
       "engagedSessions": "118",
-      "engagementRate": "0.0844062947067239"
+      "engagementRate": "0.084345961401000716"
     },
     {
       "browser": "Safari",
       "sessions": "58",
-      "activeUsers": "46",
-      "avgSessionDurationSec": "89.550503775862083",
-      "engagedSessions": "21",
-      "engagementRate": "0.36206896551724138"
+      "activeUsers": "44",
+      "avgSessionDurationSec": "88.047990810344828",
+      "engagedSessions": "20",
+      "engagementRate": "0.34482758620689657"
     },
     {
       "browser": "Edge",
@@ -42,20 +42,20 @@
       "engagementRate": "0.13333333333333333"
     },
     {
-      "browser": "(not set)",
-      "sessions": "5",
-      "activeUsers": "5",
-      "avgSessionDurationSec": "0",
-      "engagedSessions": "0",
-      "engagementRate": "0"
-    },
-    {
       "browser": "Opera",
       "sessions": "5",
       "activeUsers": "4",
       "avgSessionDurationSec": "84.7936322",
       "engagedSessions": "2",
       "engagementRate": "0.4"
+    },
+    {
+      "browser": "(not set)",
+      "sessions": "4",
+      "activeUsers": "4",
+      "avgSessionDurationSec": "0",
+      "engagedSessions": "0",
+      "engagementRate": "0"
     },
     {
       "browser": "Mozilla Compatible Agent",
@@ -75,10 +75,10 @@
     },
     {
       "browser": "YaBrowser",
-      "sessions": "2",
-      "activeUsers": "2",
-      "avgSessionDurationSec": "402.178685",
-      "engagedSessions": "2",
+      "sessions": "1",
+      "activeUsers": "1",
+      "avgSessionDurationSec": "622.770686",
+      "engagedSessions": "1",
       "engagementRate": "1"
     }
   ]
