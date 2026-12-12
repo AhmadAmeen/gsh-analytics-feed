@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T09:13:07.973Z",
-  "checked": 117,
+  "generatedAt": "2026-12-12T21:23:11.857Z",
+  "checked": 118,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 117,
+  "errors": 118,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -580,6 +580,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/tools/eu5-siege-simulator/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/tools/eu5-trade-calculator/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
