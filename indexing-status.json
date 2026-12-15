@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T00:03:23.224Z",
-  "checked": 118,
+  "generatedAt": "2026-12-15T13:44:26.453Z",
+  "checked": 120,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 118,
+  "errors": 120,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -120,6 +120,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/ck3-republic-doge-guide/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/ck3-silk-and-silver-best-trade-goods-routes/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
@@ -505,6 +510,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/history/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/history/476/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
