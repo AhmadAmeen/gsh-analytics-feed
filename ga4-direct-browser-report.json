@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-14T07:24:48.449Z",
+  "generatedAt": "2026-12-15T00:02:35.102Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1476",
-      "activeUsers": "1393",
-      "avgSessionDurationSec": "35.11119549661246",
-      "engagedSessions": "127",
-      "engagementRate": "0.086043360433604332"
+      "sessions": "1506",
+      "activeUsers": "1427",
+      "avgSessionDurationSec": "33.886692161354581",
+      "engagedSessions": "129",
+      "engagementRate": "0.08565737051792828"
     },
     {
       "browser": "Safari",
-      "sessions": "60",
-      "activeUsers": "42",
-      "avgSessionDurationSec": "92.250479833333344",
-      "engagedSessions": "22",
-      "engagementRate": "0.36666666666666664"
+      "sessions": "59",
+      "activeUsers": "41",
+      "avgSessionDurationSec": "93.681997627118648",
+      "engagedSessions": "21",
+      "engagementRate": "0.3559322033898305"
     },
     {
       "browser": "Edge",
@@ -67,10 +67,10 @@
     },
     {
       "browser": "Samsung Internet",
-      "sessions": "2",
-      "activeUsers": "2",
-      "avgSessionDurationSec": "289.09041",
-      "engagedSessions": "2",
+      "sessions": "3",
+      "activeUsers": "3",
+      "avgSessionDurationSec": "212.55588133333333",
+      "engagedSessions": "3",
       "engagementRate": "1"
     },
     {

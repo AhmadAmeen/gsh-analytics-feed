@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T07:24:50.625Z",
+  "generatedAt": "2026-12-15T00:02:37.025Z",
   "totals": {
     "clicks": 3,
-    "impressions": 237,
-    "ctr": 0.012658227848101266,
-    "position": 8.109704641350211
+    "impressions": 138,
+    "ctr": 0.021739130434782608,
+    "position": 8.181159420289855
   },
-  "rowCount": 86,
+  "rowCount": 57,
   "rows": [
     {
       "query": "eu5 1.4 guide",
       "page": "https://grand-strategy-hub.pages.dev/blog",
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 0.1,
-      "position": 8.1
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 8.11111111111111
     },
     {
       "query": "eu5 guide 1.4",
@@ -28,9 +28,9 @@
       "query": "eu5 navy composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 0.1,
-      "position": 5.3
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 6
     },
     {
       "query": "1",
@@ -49,28 +49,12 @@
       "position": 6
     },
     {
-      "query": "ck3 character",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-best-starting-character/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
-    },
-    {
       "query": "ck3 dlc ranked 2026",
       "page": "https://grand-strategy-hub.pages.dev/blog/paradox-dlc-release-schedule-2026/",
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "ck3 forced partition",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 10
+      "position": 9
     },
     {
       "query": "ck3 grand strategy game official website",
@@ -81,36 +65,12 @@
       "position": 7
     },
     {
-      "query": "ck3 inheritance laws",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "query": "ck3 laws",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 7.6
-    },
-    {
       "query": "ck3 partition vs high partition",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 11
-    },
-    {
-      "query": "ck3 should i adopt special succession type",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
     },
     {
       "query": "ck3 silk and silver guide",
@@ -121,31 +81,7 @@
       "position": 20
     },
     {
-      "query": "ck3 succession",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 9.5
-    },
-    {
-      "query": "ck3 succession crisis",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
       "query": "ck3 succession laws",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 9.6
-    },
-    {
-      "query": "crusader kings 3 succession guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
       "clicks": 0,
       "impressions": 1,
@@ -153,34 +89,10 @@
       "position": 11
     },
     {
-      "query": "crusader kings grand strategy official website",
-      "page": "https://grand-strategy-hub.pages.dev/about/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
-    },
-    {
-      "query": "crusader kings iii grand strategy game official website",
-      "page": "https://grand-strategy-hub.pages.dev/about/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
-    },
-    {
       "query": "crusader kings iii grand strategy official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
       "clicks": 0,
       "impressions": 2,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "query": "eu4 best navy composition",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 1,
       "ctr": 0,
       "position": 7
     },
@@ -193,68 +105,28 @@
       "position": 8.25
     },
     {
-      "query": "eu4 navy composition",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
-    },
-    {
-      "query": "eu4 navy guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
       "query": "eu4 trade companies",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 7.5
+      "position": 7
     },
     {
       "query": "eu4 trade company",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 6,
       "ctr": 0,
-      "position": 7.5
-    },
-    {
-      "query": "eu4 trade company regions",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "query": "eu4 trade company size",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
+      "position": 8.833333333333332
     },
     {
       "query": "eu4 trade company vs state",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 5.5
-    },
-    {
-      "query": "eu4 trade range",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 8
+      "position": 9
     },
     {
       "query": "eu5 1.4 pop growth",
@@ -265,14 +137,6 @@
       "position": 8
     },
     {
-      "query": "eu5 1.4 trade guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 13
-    },
-    {
       "query": "eu5 best navy composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
@@ -281,20 +145,12 @@
       "position": 7
     },
     {
-      "query": "eu5 best ships for maritime presence",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 5.5
-    },
-    {
       "query": "eu5 cardinals",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 5.666666666666667
+      "position": 6
     },
     {
       "query": "eu5 crusades",
@@ -303,22 +159,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 6
-    },
-    {
-      "query": "eu5 expected navy size",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
-    },
-    {
-      "query": "eu5 fleet composition",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7
     },
     {
       "query": "eu5 galley",
@@ -332,9 +172,9 @@
       "query": "eu5 galleys",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.5
+      "position": 4
     },
     {
       "query": "eu5 grand strategy game official website",
@@ -348,25 +188,17 @@
       "query": "eu5 holy orders",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "eu5 how do trade companies work",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
+      "position": 4.5
     },
     {
       "query": "eu5 how many ships for maritime presence",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 10
+      "position": 9
     },
     {
       "query": "eu5 how to push naval",
@@ -393,22 +225,6 @@
       "position": 11
     },
     {
-      "query": "eu5 light ships",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 8.5
-    },
-    {
-      "query": "eu5 maritime presence",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 9
-    },
-    {
       "query": "eu5 maritime presence how many ships",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
@@ -420,9 +236,9 @@
       "query": "eu5 naval combat",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.333333333333333
+      "position": 5
     },
     {
       "query": "eu5 naval vs land",
@@ -436,15 +252,15 @@
       "query": "eu5 navy",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 8
+      "position": 7.833333333333333
     },
     {
       "query": "eu5 navy guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
       "position": 5
     },
@@ -476,9 +292,9 @@
       "query": "eu5 pop demands",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 12.5
+      "position": 10
     },
     {
       "query": "eu5 pop needs",
@@ -492,9 +308,9 @@
       "query": "eu5 pop promotion",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.166666666666666
+      "position": 9
     },
     {
       "query": "eu5 pop satisfaction",
@@ -508,9 +324,9 @@
       "query": "eu5 pops",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6.6
+      "position": 6.75
     },
     {
       "query": "eu5 push naval",
@@ -524,65 +340,49 @@
       "query": "eu5 religious order",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9.666666666666666
+      "position": 9.5
     },
     {
       "query": "eu5 religious orders",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 11,
       "ctr": 0,
-      "position": 9.375
+      "position": 9.909090909090908
     },
     {
       "query": "eu5 ship types",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 5.5
+      "position": 3
     },
     {
       "query": "eu5 ships",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 7.5
+      "position": 7.333333333333333
     },
     {
       "query": "eu5 society of pops",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
       "position": 6
-    },
-    {
-      "query": "eu5 trade",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8
     },
     {
       "query": "eu5 trade guide",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
       "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 7.5
-    },
-    {
-      "query": "eu5 vs ck3",
-      "page": "https://grand-strategy-hub.pages.dev/blog/best-paradox-grand-strategy-game-for-beginners/",
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 10.5
+      "position": 7.5
     },
     {
       "query": "eu5 war galleon",
@@ -591,14 +391,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 6
-    },
-    {
-      "query": "europa universalis 5 1.4.7 trade guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 4
     },
     {
       "query": "europa universalis grand strategy game official website",
@@ -625,14 +417,6 @@
       "position": 7
     },
     {
-      "query": "hereditary rule ck3",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
       "query": "how to push naval eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
@@ -641,28 +425,12 @@
       "position": 10
     },
     {
-      "query": "inheritance ck3",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
-    },
-    {
       "query": "maritime presence eu5",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7.75
-    },
-    {
-      "query": "partition succession ck3",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
+      "position": 8.5
     },
     {
       "query": "religious orders eu5",
@@ -676,17 +444,17 @@
       "query": "trade companies eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.6
+      "position": 10
     },
     {
       "query": "trade company eu4",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 8.333333333333332
+      "position": 6
     },
     {
       "query": "да, давай разберем",
