@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-16T01:46:57.488Z",
+  "generatedAt": "2026-12-16T08:23:14.614Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1547",
-      "activeUsers": "1471",
-      "avgSessionDurationSec": "32.548866485455719",
-      "engagedSessions": "136",
-      "engagementRate": "0.087912087912087919"
+      "sessions": "1554",
+      "activeUsers": "1481",
+      "avgSessionDurationSec": "32.18663968211068",
+      "engagedSessions": "135",
+      "engagementRate": "0.086872586872586879"
     },
     {
       "browser": "Safari",
-      "sessions": "59",
-      "activeUsers": "41",
-      "avgSessionDurationSec": "93.681997627118648",
-      "engagedSessions": "21",
-      "engagementRate": "0.3559322033898305"
+      "sessions": "56",
+      "activeUsers": "38",
+      "avgSessionDurationSec": "98.424013571428574",
+      "engagedSessions": "20",
+      "engagementRate": "0.35714285714285715"
     },
     {
       "browser": "Edge",
-      "sessions": "22",
-      "activeUsers": "18",
-      "avgSessionDurationSec": "522.95059195454553",
-      "engagedSessions": "13",
-      "engagementRate": "0.59090909090909094"
+      "sessions": "20",
+      "activeUsers": "16",
+      "avgSessionDurationSec": "573.46508205",
+      "engagedSessions": "11",
+      "engagementRate": "0.55"
     },
     {
       "browser": "Firefox",
-      "sessions": "21",
-      "activeUsers": "19",
-      "avgSessionDurationSec": "183.15381842857144",
-      "engagedSessions": "8",
-      "engagementRate": "0.38095238095238093"
+      "sessions": "20",
+      "activeUsers": "18",
+      "avgSessionDurationSec": "191.76587475000002",
+      "engagedSessions": "7",
+      "engagementRate": "0.35"
     },
     {
       "browser": "Android Webview",
@@ -43,8 +43,8 @@
     },
     {
       "browser": "(not set)",
-      "sessions": "5",
-      "activeUsers": "5",
+      "sessions": "4",
+      "activeUsers": "4",
       "avgSessionDurationSec": "0",
       "engagedSessions": "0",
       "engagementRate": "0"
