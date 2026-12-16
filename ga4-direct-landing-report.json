@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T08:23:14.226Z",
+  "generatedAt": "2026-12-16T16:32:41.121Z",
   "rows": [
     {
       "landingPage": "/",
-      "sessions": "107",
-      "activeUsers": "102",
-      "avgSessionDurationSec": "84.01509961682244",
-      "engagementRate": "0.21495327102803738",
-      "pageViews": "166"
+      "sessions": "109",
+      "activeUsers": "104",
+      "avgSessionDurationSec": "82.473538155963311",
+      "engagementRate": "0.21100917431192662",
+      "pageViews": "168"
     },
     {
       "landingPage": "/blog/ck3-silk-and-silver-merchants",
@@ -154,6 +154,14 @@
       "pageViews": "25"
     },
     {
+      "landingPage": "/blog/ck3-silk-and-silver-launch-day",
+      "sessions": "22",
+      "activeUsers": "22",
+      "avgSessionDurationSec": "3.8939910909090911",
+      "engagementRate": "0",
+      "pageViews": "22"
+    },
+    {
       "landingPage": "/blog/eu5-1-4-trade-tariffs-economy",
       "sessions": "22",
       "activeUsers": "22",
@@ -170,20 +178,20 @@
       "pageViews": "21"
     },
     {
-      "landingPage": "/blog/ck3-silk-and-silver-launch-day",
-      "sessions": "21",
-      "activeUsers": "21",
-      "avgSessionDurationSec": "3.7658589523809525",
-      "engagementRate": "0",
-      "pageViews": "21"
-    },
-    {
       "landingPage": "/blog/eu5-tariffs-guide",
       "sessions": "21",
       "activeUsers": "21",
       "avgSessionDurationSec": "2.1083869047619048",
       "engagementRate": "0.047619047619047616",
       "pageViews": "22"
+    },
+    {
+      "landingPage": "/blog/eu4-trade-node-map",
+      "sessions": "20",
+      "activeUsers": "20",
+      "avgSessionDurationSec": "6.5503877500000005",
+      "engagementRate": "0.15",
+      "pageViews": "20"
     },
     {
       "landingPage": "/blog/eu5-combat-explained",
@@ -215,14 +223,6 @@
       "activeUsers": "19",
       "avgSessionDurationSec": "5.3496472105263155",
       "engagementRate": "0.10526315789473684",
-      "pageViews": "19"
-    },
-    {
-      "landingPage": "/blog/eu4-trade-node-map",
-      "sessions": "19",
-      "activeUsers": "19",
-      "avgSessionDurationSec": "6.895145",
-      "engagementRate": "0.15789473684210525",
       "pageViews": "19"
     },
     {
