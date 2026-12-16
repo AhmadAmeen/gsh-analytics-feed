@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:32:41.121Z",
+  "generatedAt": "2026-12-16T23:47:49.576Z",
   "rows": [
     {
       "landingPage": "/",
@@ -35,11 +35,19 @@
     },
     {
       "landingPage": "/blog/ck3-dlc-guide",
-      "sessions": "37",
-      "activeUsers": "36",
-      "avgSessionDurationSec": "17.613390756756754",
-      "engagementRate": "0.081081081081081086",
-      "pageViews": "37"
+      "sessions": "38",
+      "activeUsers": "37",
+      "avgSessionDurationSec": "60.748913894736845",
+      "engagementRate": "0.13157894736842105",
+      "pageViews": "41"
+    },
+    {
+      "landingPage": "/tools/eu4-trade-map",
+      "sessions": "34",
+      "activeUsers": "31",
+      "avgSessionDurationSec": "60.993333352941178",
+      "engagementRate": "0.67647058823529416",
+      "pageViews": "41"
     },
     {
       "landingPage": "/blog/eu4-government-reforms",
@@ -48,14 +56,6 @@
       "avgSessionDurationSec": "5.550550757575758",
       "engagementRate": "0.090909090909090912",
       "pageViews": "33"
-    },
-    {
-      "landingPage": "/tools/eu4-trade-map",
-      "sessions": "33",
-      "activeUsers": "31",
-      "avgSessionDurationSec": "59.022619303030304",
-      "engagementRate": "0.66666666666666663",
-      "pageViews": "40"
     },
     {
       "landingPage": "/blog/ck3-best-starting-character",
@@ -67,11 +67,11 @@
     },
     {
       "landingPage": "/blog/eu5-most-profitable-buildings",
-      "sessions": "31",
-      "activeUsers": "31",
-      "avgSessionDurationSec": "16.313191387096776",
-      "engagementRate": "0.16129032258064516",
-      "pageViews": "33"
+      "sessions": "32",
+      "activeUsers": "32",
+      "avgSessionDurationSec": "15.85929034375",
+      "engagementRate": "0.15625",
+      "pageViews": "34"
     },
     {
       "landingPage": "/blog/eu5-army-composition",
@@ -93,7 +93,7 @@
       "landingPage": "/blog/ck3-intrigue-guide",
       "sessions": "29",
       "activeUsers": "29",
-      "avgSessionDurationSec": "4.036070931034482",
+      "avgSessionDurationSec": "4.0360709310344829",
       "engagementRate": "0.068965517241379309",
       "pageViews": "29"
     },
@@ -106,6 +106,14 @@
       "pageViews": "28"
     },
     {
+      "landingPage": "/blog/ck3-succession-laws",
+      "sessions": "27",
+      "activeUsers": "27",
+      "avgSessionDurationSec": "4.6532555925925925",
+      "engagementRate": "0.07407407407407407",
+      "pageViews": "27"
+    },
+    {
       "landingPage": "/category/eu5",
       "sessions": "27",
       "activeUsers": "14",
@@ -114,12 +122,12 @@
       "pageViews": "35"
     },
     {
-      "landingPage": "/blog/ck3-succession-laws",
-      "sessions": "26",
-      "activeUsers": "26",
-      "avgSessionDurationSec": "4.658262923076923",
-      "engagementRate": "0.076923076923076927",
-      "pageViews": "26"
+      "landingPage": "/blog/ck3-merchant-make-gold-guide",
+      "sessions": "25",
+      "activeUsers": "25",
+      "avgSessionDurationSec": "77.59518296",
+      "engagementRate": "0.16",
+      "pageViews": "25"
     },
     {
       "landingPage": "/blog/ck3-republic-doge-guide",
@@ -130,18 +138,10 @@
       "pageViews": "25"
     },
     {
-      "landingPage": "/blog/ck3-merchant-make-gold-guide",
-      "sessions": "24",
-      "activeUsers": "24",
-      "avgSessionDurationSec": "80.828315583333335",
-      "engagementRate": "0.16666666666666666",
-      "pageViews": "24"
-    },
-    {
       "landingPage": "/blog/eu5-trade-guide",
       "sessions": "24",
       "activeUsers": "24",
-      "avgSessionDurationSec": "3.2781020000000005",
+      "avgSessionDurationSec": "3.278102",
       "engagementRate": "0",
       "pageViews": "24"
     },
@@ -234,12 +234,12 @@
       "pageViews": "22"
     },
     {
-      "landingPage": "/blog/ck3-silk-and-silver-preview",
+      "landingPage": "(not set)",
       "sessions": "18",
-      "activeUsers": "18",
-      "avgSessionDurationSec": "4.5323288333333336",
-      "engagementRate": "0.055555555555555552",
-      "pageViews": "18"
+      "activeUsers": "7",
+      "avgSessionDurationSec": "199.84228099999999",
+      "engagementRate": "0.27777777777777779",
+      "pageViews": "0"
     }
   ]
 }
