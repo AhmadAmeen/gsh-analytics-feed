@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T13:43:40.814Z",
+  "generatedAt": "2026-12-16T01:46:57.488Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1520",
-      "activeUsers": "1446",
-      "avgSessionDurationSec": "32.853401998684205",
-      "engagedSessions": "130",
-      "engagementRate": "0.085526315789473686"
+      "sessions": "1547",
+      "activeUsers": "1471",
+      "avgSessionDurationSec": "32.548866485455719",
+      "engagedSessions": "136",
+      "engagementRate": "0.087912087912087919"
     },
     {
       "browser": "Safari",
@@ -27,11 +27,11 @@
     },
     {
       "browser": "Firefox",
-      "sessions": "19",
-      "activeUsers": "17",
-      "avgSessionDurationSec": "201.59076773684211",
+      "sessions": "21",
+      "activeUsers": "19",
+      "avgSessionDurationSec": "183.15381842857144",
       "engagedSessions": "8",
-      "engagementRate": "0.42105263157894735"
+      "engagementRate": "0.38095238095238093"
     },
     {
       "browser": "Android Webview",

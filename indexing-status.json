@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T13:44:26.453Z",
-  "checked": 120,
+  "generatedAt": "2026-12-16T01:47:41.212Z",
+  "checked": 118,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 120,
+  "errors": 118,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -279,6 +279,11 @@
       "category": "error"
     },
     {
+      "url": "https://grand-strategy-hub.com/blog/eu5-byzantium-guide/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
       "url": "https://grand-strategy-hub.com/blog/eu5-cabinet-courtiers-explained/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
@@ -444,11 +449,6 @@
       "category": "error"
     },
     {
-      "url": "https://grand-strategy-hub.com/blog/gearup-booster-review/",
-      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
-      "category": "error"
-    },
-    {
       "url": "https://grand-strategy-hub.com/blog/is-eu4-still-worth-playing/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
@@ -485,11 +485,6 @@
     },
     {
       "url": "https://grand-strategy-hub.com/category/eu5/",
-      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
-      "category": "error"
-    },
-    {
-      "url": "https://grand-strategy-hub.com/category/reviews/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
@@ -535,11 +530,6 @@
     },
     {
       "url": "https://grand-strategy-hub.com/history/silk-road/",
-      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
-      "category": "error"
-    },
-    {
-      "url": "https://grand-strategy-hub.com/links/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },

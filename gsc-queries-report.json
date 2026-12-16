@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T13:43:42.893Z",
+  "generatedAt": "2026-12-16T01:46:59.777Z",
   "totals": {
-    "clicks": 3,
-    "impressions": 138,
-    "ctr": 0.021739130434782608,
-    "position": 8.181159420289855
+    "clicks": 2,
+    "impressions": 87,
+    "ctr": 0.022988505747126436,
+    "position": 8.10344827586207
   },
-  "rowCount": 57,
+  "rowCount": 38,
   "rows": [
     {
       "query": "eu5 1.4 guide",
       "page": "https://grand-strategy-hub.pages.dev/blog",
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 0.1111111111111111,
-      "position": 8.11111111111111
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 8.142857142857142
     },
     {
       "query": "eu5 guide 1.4",
@@ -25,68 +25,12 @@
       "position": 9.5
     },
     {
-      "query": "eu5 navy composition",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 1,
-      "impressions": 7,
-      "ctr": 0.14285714285714285,
-      "position": 6
-    },
-    {
-      "query": "1",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "ck3 acclamation succession",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "ck3 dlc ranked 2026",
-      "page": "https://grand-strategy-hub.pages.dev/blog/paradox-dlc-release-schedule-2026/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
       "query": "ck3 grand strategy game official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "query": "ck3 partition vs high partition",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 11
-    },
-    {
-      "query": "ck3 silk and silver guide",
-      "page": "https://grand-strategy-hub.pages.dev/category/ck3/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 20
-    },
-    {
-      "query": "ck3 succession laws",
-      "page": "https://grand-strategy-hub.pages.dev/blog/ck3-succession-laws/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
+      "position": 4
     },
     {
       "query": "crusader kings iii grand strategy official website",
@@ -105,28 +49,12 @@
       "position": 8.25
     },
     {
-      "query": "eu4 trade companies",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 7
-    },
-    {
       "query": "eu4 trade company",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 8.833333333333332
-    },
-    {
-      "query": "eu4 trade company vs state",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 9
+      "position": 4
     },
     {
       "query": "eu5 1.4 pop growth",
@@ -139,22 +67,6 @@
     {
       "query": "eu5 best navy composition",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "query": "eu5 cardinals",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "eu5 crusades",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -169,14 +81,6 @@
       "position": 10
     },
     {
-      "query": "eu5 galleys",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
-    {
       "query": "eu5 grand strategy game official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
       "clicks": 0,
@@ -188,9 +92,9 @@
       "query": "eu5 holy orders",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 4.5
+      "position": 8
     },
     {
       "query": "eu5 how many ships for maritime presence",
@@ -225,14 +129,6 @@
       "position": 11
     },
     {
-      "query": "eu5 maritime presence how many ships",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
       "query": "eu5 naval combat",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
@@ -252,9 +148,17 @@
       "query": "eu5 navy",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 3,
       "ctr": 0,
-      "position": 7.833333333333333
+      "position": 7.666666666666667
+    },
+    {
+      "query": "eu5 navy composition",
+      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5.6
     },
     {
       "query": "eu5 navy guide",
@@ -268,20 +172,12 @@
       "query": "eu5 pop",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 7.5
+      "position": 8
     },
     {
       "query": "eu5 pop based countries",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "eu5 pop demand",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
       "impressions": 1,
@@ -308,9 +204,9 @@
       "query": "eu5 pop promotion",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9
+      "position": 8.666666666666668
     },
     {
       "query": "eu5 pop satisfaction",
@@ -324,17 +220,9 @@
       "query": "eu5 pops",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.75
-    },
-    {
-      "query": "eu5 push naval",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
+      "position": 7
     },
     {
       "query": "eu5 religious order",
@@ -348,9 +236,9 @@
       "query": "eu5 religious orders",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.909090909090908
+      "position": 10
     },
     {
       "query": "eu5 ship types",
@@ -364,25 +252,17 @@
       "query": "eu5 ships",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-naval-warfare/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 7.333333333333333
+      "position": 7
     },
     {
       "query": "eu5 society of pops",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
       "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "eu5 trade guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-trade-guide/",
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 7.5
+      "position": 6
     },
     {
       "query": "eu5 war galleon",
@@ -431,38 +311,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 8.5
-    },
-    {
-      "query": "religious orders eu5",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-1-4-cardinals-crusades-religious-orders/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "trade companies eu4",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "trade company eu4",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-companies-explained/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "да, давай разберем",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
     }
   ]
 }
