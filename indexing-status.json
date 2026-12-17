@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T12:10:56.158Z",
-  "checked": 118,
+  "generatedAt": "2026-12-17T21:50:53.559Z",
+  "checked": 117,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 118,
+  "errors": 117,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -125,11 +125,6 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/ck3-silk-and-silver-best-trade-goods-routes/",
-      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
-      "category": "error"
-    },
-    {
-      "url": "https://grand-strategy-hub.com/blog/ck3-silk-and-silver-launch-day/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
