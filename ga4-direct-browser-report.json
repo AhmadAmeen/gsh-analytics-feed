@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T11:49:55.258Z",
+  "generatedAt": "2026-12-18T21:38:58.981Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1607",
-      "activeUsers": "1538",
-      "avgSessionDurationSec": "23.709097289359054",
-      "engagedSessions": "135",
-      "engagementRate": "0.084007467330429367"
+      "sessions": "1629",
+      "activeUsers": "1560",
+      "avgSessionDurationSec": "24.072116209944753",
+      "engagedSessions": "137",
+      "engagementRate": "0.084100675260896249"
     },
     {
       "browser": "Safari",

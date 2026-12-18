@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T11:49:54.849Z",
+  "generatedAt": "2026-12-18T21:38:58.621Z",
   "rows": [
     {
       "landingPage": "/",
-      "sessions": "108",
-      "activeUsers": "103",
-      "avgSessionDurationSec": "62.860863407407408",
-      "engagementRate": "0.20370370370370369",
-      "pageViews": "160"
+      "sessions": "109",
+      "activeUsers": "104",
+      "avgSessionDurationSec": "62.302148724770639",
+      "engagementRate": "0.20183486238532111",
+      "pageViews": "161"
     },
     {
       "landingPage": "/blog/ck3-silk-and-silver-merchants",
@@ -19,19 +19,19 @@
     },
     {
       "landingPage": "/blog/eu5-naval-warfare",
-      "sessions": "45",
-      "activeUsers": "25",
-      "avgSessionDurationSec": "83.942357022222225",
-      "engagementRate": "0.088888888888888892",
-      "pageViews": "46"
+      "sessions": "46",
+      "activeUsers": "26",
+      "avgSessionDurationSec": "82.354537130434778",
+      "engagementRate": "0.10869565217391304",
+      "pageViews": "47"
     },
     {
       "landingPage": "/blog/ck3-silk-and-silver-republics",
-      "sessions": "40",
-      "activeUsers": "40",
-      "avgSessionDurationSec": "1.9159966750000001",
-      "engagementRate": "0.025",
-      "pageViews": "41"
+      "sessions": "41",
+      "activeUsers": "41",
+      "avgSessionDurationSec": "1.869265048780488",
+      "engagementRate": "0.024390243902439025",
+      "pageViews": "42"
     },
     {
       "landingPage": "/blog/ck3-dlc-guide",
@@ -42,6 +42,14 @@
       "pageViews": "41"
     },
     {
+      "landingPage": "/blog/eu4-government-reforms",
+      "sessions": "35",
+      "activeUsers": "35",
+      "avgSessionDurationSec": "5.0691102",
+      "engagementRate": "0.085714285714285715",
+      "pageViews": "35"
+    },
+    {
       "landingPage": "/tools/eu4-trade-map",
       "sessions": "34",
       "activeUsers": "31",
@@ -50,12 +58,12 @@
       "pageViews": "41"
     },
     {
-      "landingPage": "/blog/eu4-government-reforms",
+      "landingPage": "/blog/ck3-best-starting-character",
       "sessions": "33",
       "activeUsers": "33",
-      "avgSessionDurationSec": "5.376329",
-      "engagementRate": "0.090909090909090912",
-      "pageViews": "33"
+      "avgSessionDurationSec": "3.9673924242424241",
+      "engagementRate": "0.060606060606060608",
+      "pageViews": "34"
     },
     {
       "landingPage": "/blog/eu5-most-profitable-buildings",
@@ -64,14 +72,6 @@
       "avgSessionDurationSec": "15.094732090909092",
       "engagementRate": "0.15151515151515152",
       "pageViews": "34"
-    },
-    {
-      "landingPage": "/blog/ck3-best-starting-character",
-      "sessions": "32",
-      "activeUsers": "32",
-      "avgSessionDurationSec": "3.9378850312499996",
-      "engagementRate": "0.0625",
-      "pageViews": "33"
     },
     {
       "landingPage": "/blog/eu5-patch-1-4-rio-salado-patch-notes",
@@ -178,6 +178,22 @@
       "pageViews": "23"
     },
     {
+      "landingPage": "/blog/eu5-combat-explained",
+      "sessions": "21",
+      "activeUsers": "21",
+      "avgSessionDurationSec": "4.9205052857142855",
+      "engagementRate": "0",
+      "pageViews": "21"
+    },
+    {
+      "landingPage": "/blog/eu5-update-1-4-rio-salado",
+      "sessions": "21",
+      "activeUsers": "21",
+      "avgSessionDurationSec": "5.7161962380952378",
+      "engagementRate": "0.23809523809523808",
+      "pageViews": "21"
+    },
+    {
       "landingPage": "/blog/ck3-how-to-play-merchant-silk-and-silver",
       "sessions": "20",
       "activeUsers": "20",
@@ -191,22 +207,6 @@
       "activeUsers": "20",
       "avgSessionDurationSec": "6.5503877500000005",
       "engagementRate": "0.15",
-      "pageViews": "20"
-    },
-    {
-      "landingPage": "/blog/eu5-combat-explained",
-      "sessions": "20",
-      "activeUsers": "20",
-      "avgSessionDurationSec": "4.92378965",
-      "engagementRate": "0",
-      "pageViews": "20"
-    },
-    {
-      "landingPage": "/blog/eu5-update-1-4-rio-salado",
-      "sessions": "20",
-      "activeUsers": "20",
-      "avgSessionDurationSec": "6.00200605",
-      "engagementRate": "0.25",
       "pageViews": "20"
     },
     {
