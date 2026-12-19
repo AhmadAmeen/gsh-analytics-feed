@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:38:57.886Z",
+  "generatedAt": "2026-12-19T11:17:45.138Z",
   "rows": [
-    {
-      "page": "/history/silk-road/",
-      "sessions": "30",
-      "activeUsers": "17",
-      "avgSessionDurationSec": "377.75534686666663",
-      "userEngagementDurationSec": "52709",
-      "engagedSessions": "13",
-      "pageViews": "39"
-    },
     {
       "page": "/history/1066/",
       "sessions": "21",
@@ -18,6 +9,15 @@
       "userEngagementDurationSec": "23016",
       "engagedSessions": "15",
       "pageViews": "24"
+    },
+    {
+      "page": "/history/silk-road/",
+      "sessions": "22",
+      "activeUsers": "15",
+      "avgSessionDurationSec": "118.44284363636365",
+      "userEngagementDurationSec": "15409",
+      "engagedSessions": "7",
+      "pageViews": "27"
     },
     {
       "page": "/history/1444/",
@@ -39,12 +39,12 @@
     },
     {
       "page": "/",
-      "sessions": "171",
-      "activeUsers": "159",
-      "avgSessionDurationSec": "26.717208058479532",
-      "userEngagementDurationSec": "8882",
-      "engagedSessions": "64",
-      "pageViews": "184"
+      "sessions": "159",
+      "activeUsers": "150",
+      "avgSessionDurationSec": "28.172705075471697",
+      "userEngagementDurationSec": "8823",
+      "engagedSessions": "62",
+      "pageViews": "174"
     },
     {
       "page": "/history/",
@@ -57,66 +57,66 @@
     },
     {
       "page": "/blog/eu5-army-composition/",
-      "sessions": "100",
-      "activeUsers": "77",
-      "avgSessionDurationSec": "101.10625177999998",
-      "userEngagementDurationSec": "5911",
-      "engagedSessions": "57",
-      "pageViews": "96"
+      "sessions": "96",
+      "activeUsers": "73",
+      "avgSessionDurationSec": "96.535654687499985",
+      "userEngagementDurationSec": "5669",
+      "engagedSessions": "54",
+      "pageViews": "92"
     },
     {
       "page": "/blog/ck3-silk-and-silver-merchants/",
-      "sessions": "114",
-      "activeUsers": "102",
-      "avgSessionDurationSec": "101.73588064035087",
-      "userEngagementDurationSec": "4945",
+      "sessions": "108",
+      "activeUsers": "96",
+      "avgSessionDurationSec": "108.95172562037035",
+      "userEngagementDurationSec": "5136",
       "engagedSessions": "49",
-      "pageViews": "117"
+      "pageViews": "111"
     },
     {
       "page": "/tools/eu4-trade-map/",
-      "sessions": "93",
-      "activeUsers": "76",
-      "avgSessionDurationSec": "86.522920172043",
-      "userEngagementDurationSec": "4756",
+      "sessions": "92",
+      "activeUsers": "77",
+      "avgSessionDurationSec": "87.319180663043468",
+      "userEngagementDurationSec": "4842",
       "engagedSessions": "61",
       "pageViews": "98"
     },
     {
       "page": "/blog/eu5-subjects-guide/",
-      "sessions": "71",
-      "activeUsers": "56",
-      "avgSessionDurationSec": "75.957820492957751",
-      "userEngagementDurationSec": "4085",
-      "engagedSessions": "28",
-      "pageViews": "70"
+      "sessions": "69",
+      "activeUsers": "53",
+      "avgSessionDurationSec": "75.376948768115923",
+      "userEngagementDurationSec": "3893",
+      "engagedSessions": "27",
+      "pageViews": "67"
     },
     {
       "page": "/blog/eu5-naval-warfare/",
-      "sessions": "86",
-      "activeUsers": "57",
-      "avgSessionDurationSec": "109.94203567441859",
-      "userEngagementDurationSec": "3385",
+      "sessions": "83",
+      "activeUsers": "55",
+      "avgSessionDurationSec": "113.90269743373493",
+      "userEngagementDurationSec": "3383",
       "engagedSessions": "30",
-      "pageViews": "84"
+      "pageViews": "81"
     },
     {
       "page": "/blog/eu5-most-profitable-buildings/",
-      "sessions": "72",
-      "activeUsers": "56",
-      "avgSessionDurationSec": "65.653595763888887",
+      "sessions": "70",
+      "activeUsers": "55",
+      "avgSessionDurationSec": "67.529412785714285",
       "userEngagementDurationSec": "3382",
       "engagedSessions": "27",
-      "pageViews": "69"
+      "pageViews": "67"
     },
     {
       "page": "/blog/eu5-1-4-trade-tariffs-economy/",
-      "sessions": "62",
-      "activeUsers": "56",
-      "avgSessionDurationSec": "99.00172585483871",
+      "sessions": "64",
+      "activeUsers": "58",
+      "avgSessionDurationSec": "95.995678390625",
       "userEngagementDurationSec": "3248",
       "engagedSessions": "30",
-      "pageViews": "61"
+      "pageViews": "63"
     },
     {
       "page": "/blog/eu5-best-trade-goods/",
@@ -128,6 +128,15 @@
       "pageViews": "48"
     },
     {
+      "page": "/blog/eu4-government-reforms/",
+      "sessions": "89",
+      "activeUsers": "63",
+      "avgSessionDurationSec": "75.744292561797749",
+      "userEngagementDurationSec": "2505",
+      "engagedSessions": "19",
+      "pageViews": "83"
+    },
+    {
       "page": "/blog/eu5-formable-nations-list/",
       "sessions": "33",
       "activeUsers": "31",
@@ -135,15 +144,6 @@
       "userEngagementDurationSec": "2316",
       "engagedSessions": "11",
       "pageViews": "30"
-    },
-    {
-      "page": "/blog/eu4-government-reforms/",
-      "sessions": "95",
-      "activeUsers": "69",
-      "avgSessionDurationSec": "70.986413210526322",
-      "userEngagementDurationSec": "2301",
-      "engagedSessions": "21",
-      "pageViews": "89"
     },
     {
       "page": "/blog/eu5-black-death-survival-guide/",
@@ -156,75 +156,75 @@
     },
     {
       "page": "/blog/ck3-merchant-make-gold-guide/",
-      "sessions": "43",
-      "activeUsers": "41",
-      "avgSessionDurationSec": "90.849157697674414",
+      "sessions": "45",
+      "activeUsers": "42",
+      "avgSessionDurationSec": "86.930826377777777",
       "userEngagementDurationSec": "2165",
-      "engagedSessions": "13",
-      "pageViews": "42"
-    },
-    {
-      "page": "/blog/best-nations-eu5-1-4/",
-      "sessions": "32",
-      "activeUsers": "27",
-      "avgSessionDurationSec": "57.61089615625",
-      "userEngagementDurationSec": "1733",
-      "engagedSessions": "22",
-      "pageViews": "33"
-    },
-    {
-      "page": "/blog/best-eu4-dlc/",
-      "sessions": "25",
-      "activeUsers": "18",
-      "avgSessionDurationSec": "286.46186816",
-      "userEngagementDurationSec": "1732",
       "engagedSessions": "15",
-      "pageViews": "26"
+      "pageViews": "43"
     },
     {
       "page": "/blog/eu5-new-players-path/",
       "sessions": "39",
       "activeUsers": "32",
-      "avgSessionDurationSec": "66.149809948717959",
+      "avgSessionDurationSec": "66.280261743589733",
       "userEngagementDurationSec": "1656",
-      "engagedSessions": "18",
+      "engagedSessions": "19",
       "pageViews": "43"
     },
     {
+      "page": "/blog/best-nations-eu5-1-4/",
+      "sessions": "33",
+      "activeUsers": "28",
+      "avgSessionDurationSec": "53.250091515151517",
+      "userEngagementDurationSec": "1637",
+      "engagedSessions": "23",
+      "pageViews": "34"
+    },
+    {
       "page": "/blog/ck3-china-guide-mandate-of-heaven/",
-      "sessions": "42",
+      "sessions": "41",
       "activeUsers": "40",
-      "avgSessionDurationSec": "42.699082666666669",
+      "avgSessionDurationSec": "43.740523707317074",
       "userEngagementDurationSec": "1613",
       "engagedSessions": "10",
-      "pageViews": "42"
+      "pageViews": "41"
     },
     {
       "page": "/blog/eu5-byzantium-guide/",
-      "sessions": "14",
-      "activeUsers": "12",
-      "avgSessionDurationSec": "118.5305422142857",
+      "sessions": "15",
+      "activeUsers": "13",
+      "avgSessionDurationSec": "111.058559",
       "userEngagementDurationSec": "1610",
       "engagedSessions": "7",
-      "pageViews": "13"
+      "pageViews": "14"
     },
     {
       "page": "/blog/eu5-tariffs-guide/",
       "sessions": "43",
-      "activeUsers": "35",
+      "activeUsers": "34",
       "avgSessionDurationSec": "86.505049023255808",
       "userEngagementDurationSec": "1606",
       "engagedSessions": "15",
       "pageViews": "40"
     },
     {
+      "page": "/blog/best-eu4-dlc/",
+      "sessions": "27",
+      "activeUsers": "19",
+      "avgSessionDurationSec": "258.02652362962965",
+      "userEngagementDurationSec": "1539",
+      "engagedSessions": "14",
+      "pageViews": "27"
+    },
+    {
       "page": "/blog/eu5-pop-system/",
-      "sessions": "54",
+      "sessions": "53",
       "activeUsers": "24",
-      "avgSessionDurationSec": "40.296189240740745",
+      "avgSessionDurationSec": "41.093376283018863",
       "userEngagementDurationSec": "1362",
       "engagedSessions": "6",
-      "pageViews": "52"
+      "pageViews": "51"
     },
     {
       "page": "/blog/eu5-holy-roman-empire-guide/",
@@ -237,12 +237,12 @@
     },
     {
       "page": "/blog/eu5-trade-guide/",
-      "sessions": "45",
-      "activeUsers": "37",
-      "avgSessionDurationSec": "62.711283222222228",
+      "sessions": "44",
+      "activeUsers": "36",
+      "avgSessionDurationSec": "64.136539659090914",
       "userEngagementDurationSec": "1276",
       "engagedSessions": "14",
-      "pageViews": "42"
+      "pageViews": "41"
     },
     {
       "page": "/blog/eu5-government-types-explained/",
@@ -255,48 +255,66 @@
     },
     {
       "page": "/category/eu5/",
-      "sessions": "74",
-      "activeUsers": "50",
-      "avgSessionDurationSec": "57.966163256756751",
-      "userEngagementDurationSec": "986",
+      "sessions": "75",
+      "activeUsers": "51",
+      "avgSessionDurationSec": "57.574145306666672",
+      "userEngagementDurationSec": "1016",
       "engagedSessions": "42",
-      "pageViews": "94"
+      "pageViews": "95"
     },
     {
       "page": "/blog/eu4-trade-power-merchants-steering/",
-      "sessions": "14",
-      "activeUsers": "14",
-      "avgSessionDurationSec": "112.57591000000001",
+      "sessions": "15",
+      "activeUsers": "15",
+      "avgSessionDurationSec": "105.451606",
       "userEngagementDurationSec": "953",
       "engagedSessions": "7",
-      "pageViews": "15"
+      "pageViews": "16"
+    },
+    {
+      "page": "/blog/eu5-economy-basics/",
+      "sessions": "41",
+      "activeUsers": "34",
+      "avgSessionDurationSec": "98.556542707317064",
+      "userEngagementDurationSec": "842",
+      "engagedSessions": "20",
+      "pageViews": "43"
     },
     {
       "page": "/blog/ck3-best-starting-character/",
       "sessions": "68",
       "activeUsers": "63",
-      "avgSessionDurationSec": "72.799268529411762",
-      "userEngagementDurationSec": "877",
-      "engagedSessions": "19",
+      "avgSessionDurationSec": "64.132294",
+      "userEngagementDurationSec": "838",
+      "engagedSessions": "18",
       "pageViews": "67"
     },
     {
-      "page": "/blog/eu5-economy-basics/",
-      "sessions": "42",
-      "activeUsers": "35",
-      "avgSessionDurationSec": "96.14892966666666",
-      "userEngagementDurationSec": "840",
-      "engagedSessions": "19",
-      "pageViews": "44"
+      "page": "/blog/eu4-trade-node-map/",
+      "sessions": "33",
+      "activeUsers": "33",
+      "avgSessionDurationSec": "30.81455396969697",
+      "userEngagementDurationSec": "833",
+      "engagedSessions": "13",
+      "pageViews": "33"
+    },
+    {
+      "page": "/blog/best-eu5-starting-nation/",
+      "sessions": "23",
+      "activeUsers": "21",
+      "avgSessionDurationSec": "127.10426691304347",
+      "userEngagementDurationSec": "780",
+      "engagedSessions": "14",
+      "pageViews": "24"
     },
     {
       "page": "/blog/ck3-silk-and-silver-republics/",
-      "sessions": "61",
-      "activeUsers": "59",
-      "avgSessionDurationSec": "25.838780098360655",
-      "userEngagementDurationSec": "809",
-      "engagedSessions": "11",
-      "pageViews": "61"
+      "sessions": "55",
+      "activeUsers": "54",
+      "avgSessionDurationSec": "28.018447509090912",
+      "userEngagementDurationSec": "774",
+      "engagedSessions": "10",
+      "pageViews": "55"
     },
     {
       "page": "/blog/ck3-keep-track-of-your-dynasty/",
@@ -306,33 +324,6 @@
       "userEngagementDurationSec": "738",
       "engagedSessions": "7",
       "pageViews": "18"
-    },
-    {
-      "page": "/blog/best-eu5-starting-nation/",
-      "sessions": "21",
-      "activeUsers": "19",
-      "avgSessionDurationSec": "139.2094351904762",
-      "userEngagementDurationSec": "699",
-      "engagedSessions": "14",
-      "pageViews": "22"
-    },
-    {
-      "page": "/category/ck3/",
-      "sessions": "29",
-      "activeUsers": "26",
-      "avgSessionDurationSec": "39.963730931034483",
-      "userEngagementDurationSec": "638",
-      "engagedSessions": "20",
-      "pageViews": "35"
-    },
-    {
-      "page": "/blog/eu4-trade-node-map/",
-      "sessions": "32",
-      "activeUsers": "32",
-      "avgSessionDurationSec": "38.17003928125",
-      "userEngagementDurationSec": "627",
-      "engagedSessions": "14",
-      "pageViews": "32"
     },
     {
       "page": "/blog/eu5-performance-late-game-speed/",
@@ -353,31 +344,40 @@
       "pageViews": "19"
     },
     {
-      "page": "/blog/eu5-loans-government-bonds/",
-      "sessions": "22",
-      "activeUsers": "20",
-      "avgSessionDurationSec": "78.860249818181813",
-      "userEngagementDurationSec": "587",
-      "engagedSessions": "4",
-      "pageViews": "20"
+      "page": "/category/ck3/",
+      "sessions": "27",
+      "activeUsers": "24",
+      "avgSessionDurationSec": "41.28085596296296",
+      "userEngagementDurationSec": "594",
+      "engagedSessions": "19",
+      "pageViews": "32"
     },
     {
-      "page": "/blog/eu5-political-influence/",
-      "sessions": "36",
-      "activeUsers": "30",
-      "avgSessionDurationSec": "38.715914722222223",
-      "userEngagementDurationSec": "584",
-      "engagedSessions": "9",
-      "pageViews": "35"
+      "page": "/blog/eu5-loans-government-bonds/",
+      "sessions": "21",
+      "activeUsers": "19",
+      "avgSessionDurationSec": "82.615499809523811",
+      "userEngagementDurationSec": "587",
+      "engagedSessions": "4",
+      "pageViews": "19"
     },
     {
       "page": "/blog/eu5-achievements-guide/",
-      "sessions": "29",
-      "activeUsers": "29",
-      "avgSessionDurationSec": "25.482282275862072",
+      "sessions": "28",
+      "activeUsers": "28",
+      "avgSessionDurationSec": "26.392363785714288",
       "userEngagementDurationSec": "571",
       "engagedSessions": "5",
-      "pageViews": "29"
+      "pageViews": "28"
+    },
+    {
+      "page": "/blog/eu5-political-influence/",
+      "sessions": "32",
+      "activeUsers": "27",
+      "avgSessionDurationSec": "33.3544640625",
+      "userEngagementDurationSec": "549",
+      "engagedSessions": "8",
+      "pageViews": "31"
     },
     {
       "page": "/blog/eu4-estates-crownland-privileges/",
@@ -390,39 +390,48 @@
     },
     {
       "page": "/blog/ck3-republic-doge-guide/",
-      "sessions": "38",
-      "activeUsers": "34",
-      "avgSessionDurationSec": "39.118017921052626",
+      "sessions": "35",
+      "activeUsers": "33",
+      "avgSessionDurationSec": "42.470990885714286",
       "userEngagementDurationSec": "475",
       "engagedSessions": "6",
-      "pageViews": "35"
+      "pageViews": "33"
     },
     {
       "page": "/blog/eu5-societal-values-explained/",
-      "sessions": "15",
-      "activeUsers": "15",
-      "avgSessionDurationSec": "105.1337706",
+      "sessions": "14",
+      "activeUsers": "14",
+      "avgSessionDurationSec": "112.64332564285715",
       "userEngagementDurationSec": "468",
       "engagedSessions": "8",
-      "pageViews": "15"
+      "pageViews": "14"
     },
     {
       "page": "/blog/eu5-console-commands-guide/",
       "sessions": "28",
       "activeUsers": "27",
-      "avgSessionDurationSec": "21.105268178571425",
+      "avgSessionDurationSec": "21.105268178571428",
       "userEngagementDurationSec": "463",
       "engagedSessions": "6",
       "pageViews": "32"
     },
     {
+      "page": "/blog/ck3-silk-and-silver-best-trade-goods-routes/",
+      "sessions": "20",
+      "activeUsers": "16",
+      "avgSessionDurationSec": "13.757746700000002",
+      "userEngagementDurationSec": "448",
+      "engagedSessions": "9",
+      "pageViews": "17"
+    },
+    {
       "page": "/blog/ck3-succession-laws/",
-      "sessions": "36",
-      "activeUsers": "36",
-      "avgSessionDurationSec": "16.436606555555556",
-      "userEngagementDurationSec": "436",
+      "sessions": "37",
+      "activeUsers": "37",
+      "avgSessionDurationSec": "16.162576513513514",
+      "userEngagementDurationSec": "437",
       "engagedSessions": "8",
-      "pageViews": "36"
+      "pageViews": "37"
     },
     {
       "page": "/history/hundred-years-war/",
@@ -434,22 +443,13 @@
       "pageViews": "20"
     },
     {
-      "page": "/blog/ck3-update-1-21-free-vs-paid/",
-      "sessions": "35",
-      "activeUsers": "35",
-      "avgSessionDurationSec": "21.424094285714286",
-      "userEngagementDurationSec": "410",
-      "engagedSessions": "13",
-      "pageViews": "36"
-    },
-    {
       "page": "/blog/ck3-by-god-alone/",
-      "sessions": "17",
-      "activeUsers": "17",
-      "avgSessionDurationSec": "28.847164176470589",
+      "sessions": "16",
+      "activeUsers": "16",
+      "avgSessionDurationSec": "30.6501119375",
       "userEngagementDurationSec": "408",
       "engagedSessions": "3",
-      "pageViews": "17"
+      "pageViews": "16"
     }
   ]
 }
