@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T20:56:26.164Z",
-  "checked": 117,
+  "generatedAt": "2026-12-20T11:27:29.558Z",
+  "checked": 118,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 117,
+  "errors": 118,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -50,6 +50,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/best-paradox-grand-strategy-game-for-beginners/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/ck3-1-21-districts-buildings-guide/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },

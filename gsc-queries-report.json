@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-19T20:55:43.251Z",
+  "generatedAt": "2026-12-20T11:26:43.892Z",
   "totals": {
-    "clicks": 1,
-    "impressions": 35,
-    "ctr": 0.02857142857142857,
-    "position": 8.17142857142857
+    "clicks": 0,
+    "impressions": 22,
+    "ctr": 0,
+    "position": 7.7272727272727275
   },
-  "rowCount": 15,
+  "rowCount": 7,
   "rows": [
-    {
-      "query": "eu5 guide 1.4",
-      "page": "https://grand-strategy-hub.pages.dev/blog",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 11
-    },
     {
       "query": "ck3 grand strategy game official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
@@ -28,9 +20,9 @@
       "query": "crusader kings iii grand strategy official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 7
+      "position": 3
     },
     {
       "query": "eu4 grand strategy game official website",
@@ -52,65 +44,9 @@
       "query": "eu5 1.4 guide",
       "page": "https://grand-strategy-hub.pages.dev/blog",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
       "position": 9
-    },
-    {
-      "query": "eu5 1.4 pop growth",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "query": "eu5 grand strategy game official website",
-      "page": "https://grand-strategy-hub.pages.dev/about/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "eu5 pop",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "query": "eu5 pop needs",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "eu5 pop promotion",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "query": "eu5 pop satisfaction",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "eu5 pops",
-      "page": "https://grand-strategy-hub.pages.dev/blog/eu5-pop-system/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8
     },
     {
       "query": "europa universalis grand strategy game official website",
@@ -124,9 +60,9 @@
       "query": "europa universalis iv grand strategy official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 7.5
     }
   ]
 }
