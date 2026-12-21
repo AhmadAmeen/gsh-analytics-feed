@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T21:09:31.267Z",
+  "generatedAt": "2026-12-21T13:55:18.638Z",
   "totals": {
     "clicks": 0,
-    "impressions": 22,
+    "impressions": 21,
     "ctr": 0,
-    "position": 7.7272727272727275
+    "position": 7.571428571428571
   },
   "rowCount": 7,
   "rows": [
@@ -28,9 +28,9 @@
       "query": "eu4 grand strategy game official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 7.125
+      "position": 6.571428571428571
     },
     {
       "query": "eu4 trade company",

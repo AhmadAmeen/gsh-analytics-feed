@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-20T21:09:29.110Z",
+  "generatedAt": "2026-12-21T13:55:16.334Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1544",
-      "activeUsers": "1492",
-      "avgSessionDurationSec": "19.51293523704663",
-      "engagedSessions": "128",
-      "engagementRate": "0.082901554404145081"
+      "sessions": "1473",
+      "activeUsers": "1421",
+      "avgSessionDurationSec": "20.37881385132383",
+      "engagedSessions": "131",
+      "engagementRate": "0.088934147997284455"
     },
     {
       "browser": "Safari",
-      "sessions": "56",
-      "activeUsers": "36",
-      "avgSessionDurationSec": "112.34461916071427",
+      "sessions": "58",
+      "activeUsers": "37",
+      "avgSessionDurationSec": "108.38523431034481",
       "engagedSessions": "22",
-      "engagementRate": "0.39285714285714285"
+      "engagementRate": "0.37931034482758619"
     },
     {
       "browser": "(not set)",
@@ -27,19 +27,11 @@
     },
     {
       "browser": "Edge",
-      "sessions": "20",
-      "activeUsers": "16",
-      "avgSessionDurationSec": "361.67997865",
-      "engagedSessions": "12",
-      "engagementRate": "0.6"
-    },
-    {
-      "browser": "Firefox",
-      "sessions": "19",
-      "activeUsers": "18",
-      "avgSessionDurationSec": "202.18138847368422",
-      "engagedSessions": "7",
-      "engagementRate": "0.36842105263157893"
+      "sessions": "18",
+      "activeUsers": "14",
+      "avgSessionDurationSec": "401.23639666666668",
+      "engagedSessions": "10",
+      "engagementRate": "0.55555555555555558"
     },
     {
       "browser": "Android Webview",
@@ -48,6 +40,14 @@
       "avgSessionDurationSec": "1.34638",
       "engagedSessions": "1",
       "engagementRate": "0.058823529411764705"
+    },
+    {
+      "browser": "Firefox",
+      "sessions": "17",
+      "activeUsers": "17",
+      "avgSessionDurationSec": "194.24057735294119",
+      "engagedSessions": "6",
+      "engagementRate": "0.35294117647058826"
     },
     {
       "browser": "Mozilla Compatible Agent",
@@ -67,11 +67,11 @@
     },
     {
       "browser": "Opera",
-      "sessions": "1",
-      "activeUsers": "1",
-      "avgSessionDurationSec": "1.927517",
-      "engagedSessions": "0",
-      "engagementRate": "0"
+      "sessions": "2",
+      "activeUsers": "2",
+      "avgSessionDurationSec": "11.6732385",
+      "engagedSessions": "1",
+      "engagementRate": "0.5"
     },
     {
       "browser": "YaBrowser",
