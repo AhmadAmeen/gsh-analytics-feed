@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T00:07:40.546Z",
-  "checked": 118,
+  "generatedAt": "2026-12-22T13:17:01.307Z",
+  "checked": 120,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 118,
+  "errors": 120,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -55,6 +55,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/ck3-1-21-districts-buildings-guide/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/ck3-best-merchant-republic-starts/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
@@ -520,6 +525,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/history/1444/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/history/habsburgs/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
