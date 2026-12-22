@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-21T13:55:16.334Z",
+  "generatedAt": "2026-12-22T00:06:53.338Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1473",
-      "activeUsers": "1421",
-      "avgSessionDurationSec": "20.37881385132383",
-      "engagedSessions": "131",
-      "engagementRate": "0.088934147997284455"
+      "sessions": "1526",
+      "activeUsers": "1472",
+      "avgSessionDurationSec": "20.302673753604193",
+      "engagedSessions": "137",
+      "engagementRate": "0.089777195281782435"
     },
     {
       "browser": "Safari",
-      "sessions": "58",
-      "activeUsers": "37",
-      "avgSessionDurationSec": "108.38523431034481",
+      "sessions": "62",
+      "activeUsers": "41",
+      "avgSessionDurationSec": "101.48122451612902",
       "engagedSessions": "22",
-      "engagementRate": "0.37931034482758619"
+      "engagementRate": "0.35483870967741937"
     },
     {
       "browser": "(not set)",
@@ -27,27 +27,27 @@
     },
     {
       "browser": "Edge",
-      "sessions": "18",
-      "activeUsers": "14",
-      "avgSessionDurationSec": "401.23639666666668",
-      "engagedSessions": "10",
-      "engagementRate": "0.55555555555555558"
-    },
-    {
-      "browser": "Android Webview",
-      "sessions": "17",
-      "activeUsers": "17",
-      "avgSessionDurationSec": "1.34638",
-      "engagedSessions": "1",
-      "engagementRate": "0.058823529411764705"
+      "sessions": "19",
+      "activeUsers": "15",
+      "avgSessionDurationSec": "389.23242973684211",
+      "engagedSessions": "11",
+      "engagementRate": "0.57894736842105265"
     },
     {
       "browser": "Firefox",
-      "sessions": "17",
-      "activeUsers": "17",
-      "avgSessionDurationSec": "194.24057735294119",
-      "engagedSessions": "6",
-      "engagementRate": "0.35294117647058826"
+      "sessions": "19",
+      "activeUsers": "19",
+      "avgSessionDurationSec": "174.62985963157894",
+      "engagedSessions": "7",
+      "engagementRate": "0.36842105263157893"
+    },
+    {
+      "browser": "Android Webview",
+      "sessions": "18",
+      "activeUsers": "18",
+      "avgSessionDurationSec": "2.0094821111111107",
+      "engagedSessions": "2",
+      "engagementRate": "0.1111111111111111"
     },
     {
       "browser": "Mozilla Compatible Agent",
