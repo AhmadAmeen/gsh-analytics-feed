@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-22T22:46:44.774Z",
+  "generatedAt": "2026-12-23T12:56:12.296Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1476",
-      "activeUsers": "1429",
-      "avgSessionDurationSec": "15.04357949390244",
-      "engagedSessions": "135",
-      "engagementRate": "0.091463414634146339"
+      "sessions": "1427",
+      "activeUsers": "1387",
+      "avgSessionDurationSec": "13.427337977575332",
+      "engagedSessions": "128",
+      "engagementRate": "0.089698668535388923"
     },
     {
       "browser": "Safari",
-      "sessions": "62",
-      "activeUsers": "41",
-      "avgSessionDurationSec": "102.42512012903227",
-      "engagedSessions": "22",
-      "engagementRate": "0.35483870967741937"
+      "sessions": "60",
+      "activeUsers": "40",
+      "avgSessionDurationSec": "102.0937625",
+      "engagedSessions": "20",
+      "engagementRate": "0.33333333333333331"
     },
     {
       "browser": "(not set)",
@@ -26,12 +26,20 @@
       "engagementRate": "0"
     },
     {
+      "browser": "Edge",
+      "sessions": "19",
+      "activeUsers": "15",
+      "avgSessionDurationSec": "309.3288553157895",
+      "engagedSessions": "10",
+      "engagementRate": "0.52631578947368418"
+    },
+    {
       "browser": "Firefox",
-      "sessions": "20",
-      "activeUsers": "20",
-      "avgSessionDurationSec": "165.89836665",
+      "sessions": "19",
+      "activeUsers": "19",
+      "avgSessionDurationSec": "174.60800678947371",
       "engagedSessions": "7",
-      "engagementRate": "0.35"
+      "engagementRate": "0.36842105263157893"
     },
     {
       "browser": "Android Webview",
@@ -40,14 +48,6 @@
       "avgSessionDurationSec": "2.0094821111111107",
       "engagedSessions": "2",
       "engagementRate": "0.1111111111111111"
-    },
-    {
-      "browser": "Edge",
-      "sessions": "18",
-      "activeUsers": "15",
-      "avgSessionDurationSec": "326.43260666666663",
-      "engagedSessions": "10",
-      "engagementRate": "0.55555555555555558"
     },
     {
       "browser": "Mozilla Compatible Agent",

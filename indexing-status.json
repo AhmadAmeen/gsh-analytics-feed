@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T22:47:35.025Z",
-  "checked": 120,
+  "generatedAt": "2026-12-23T12:56:59.287Z",
+  "checked": 121,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 120,
+  "errors": 121,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -210,6 +210,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/eu4-holy-roman-emperor-guide/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/eu4-personal-union-guide/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
