@@ -1,26 +1,18 @@
 {
-  "generatedAt": "2026-12-23T22:37:50.667Z",
+  "generatedAt": "2026-12-24T13:00:27.987Z",
   "totals": {
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 7,
     "ctr": 0,
-    "position": 6.818181818181818
+    "position": 6.857142857142857
   },
-  "rowCount": 5,
+  "rowCount": 3,
   "rows": [
-    {
-      "query": "ck3 grand strategy game official website",
-      "page": "https://grand-strategy-hub.pages.dev/about/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
     {
       "query": "eu4 grand strategy game official website",
       "page": "https://grand-strategy-hub.pages.dev/about/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
       "position": 6
     },
@@ -31,14 +23,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9
-    },
-    {
-      "query": "europa universalis grand strategy game official website",
-      "page": "https://grand-strategy-hub.pages.dev/about/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
     },
     {
       "query": "europa universalis iv grand strategy official website",
