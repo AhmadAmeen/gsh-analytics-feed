@@ -1,36 +1,20 @@
 {
-  "generatedAt": "2026-12-24T22:32:09.738Z",
+  "generatedAt": "2026-12-25T12:53:43.912Z",
   "totals": {
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 1,
     "ctr": 0,
-    "position": 6.857142857142857
+    "position": 15
   },
-  "rowCount": 3,
+  "rowCount": 1,
   "rows": [
     {
-      "query": "eu4 grand strategy game official website",
-      "page": "https://grand-strategy-hub.pages.dev/about/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "eu5 1.4 guide",
-      "page": "https://grand-strategy-hub.pages.dev/blog",
+      "query": "site:pages.dev (intitle:node foundation or inurl:node foundation)",
+      "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "europa universalis iv grand strategy official website",
-      "page": "https://grand-strategy-hub.pages.dev/about/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7.5
+      "position": 15
     }
   ]
 }

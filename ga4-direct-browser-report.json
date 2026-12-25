@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-24T22:32:07.612Z",
+  "generatedAt": "2026-12-25T12:53:41.901Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1461",
-      "activeUsers": "1416",
-      "avgSessionDurationSec": "13.633623852156058",
-      "engagedSessions": "134",
-      "engagementRate": "0.0917180013689254"
+      "sessions": "1460",
+      "activeUsers": "1411",
+      "avgSessionDurationSec": "13.711089549315068",
+      "engagedSessions": "137",
+      "engagementRate": "0.093835616438356168"
     },
     {
       "browser": "Safari",
-      "sessions": "60",
-      "activeUsers": "40",
-      "avgSessionDurationSec": "102.13832161666667",
+      "sessions": "63",
+      "activeUsers": "43",
+      "avgSessionDurationSec": "97.324647365079372",
       "engagedSessions": "20",
-      "engagementRate": "0.33333333333333331"
+      "engagementRate": "0.31746031746031744"
     },
     {
       "browser": "(not set)",
@@ -27,11 +27,11 @@
     },
     {
       "browser": "Firefox",
-      "sessions": "23",
-      "activeUsers": "23",
-      "avgSessionDurationSec": "147.09651904347828",
-      "engagedSessions": "8",
-      "engagementRate": "0.34782608695652173"
+      "sessions": "24",
+      "activeUsers": "24",
+      "avgSessionDurationSec": "141.50386645833333",
+      "engagedSessions": "9",
+      "engagementRate": "0.375"
     },
     {
       "browser": "Edge",
@@ -58,20 +58,20 @@
       "engagementRate": "0"
     },
     {
-      "browser": "Samsung Internet",
-      "sessions": "3",
-      "activeUsers": "3",
-      "avgSessionDurationSec": "212.55588133333333",
-      "engagedSessions": "3",
-      "engagementRate": "1"
-    },
-    {
       "browser": "Opera",
       "sessions": "2",
       "activeUsers": "2",
       "avgSessionDurationSec": "11.6732385",
       "engagedSessions": "1",
       "engagementRate": "0.5"
+    },
+    {
+      "browser": "Samsung Internet",
+      "sessions": "2",
+      "activeUsers": "2",
+      "avgSessionDurationSec": "84.636324",
+      "engagedSessions": "2",
+      "engagementRate": "1"
     },
     {
       "browser": "YaBrowser",
