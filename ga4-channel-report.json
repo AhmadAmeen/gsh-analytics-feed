@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-26T12:12:40.532Z",
+  "generatedAt": "2026-12-26T21:26:54.127Z",
   "rows": [
     {
       "channel": "Direct",
-      "sessions": "1665",
-      "engagedSessions": "188",
-      "engagementRate": "0.11291291291291292",
-      "avgSessionDurationSec": "22.507543276876874"
+      "sessions": "1701",
+      "engagedSessions": "194",
+      "engagementRate": "0.11405055849500294",
+      "avgSessionDurationSec": "22.230571630217518"
     },
     {
       "channel": "Organic Search",
-      "sessions": "812",
-      "engagedSessions": "427",
-      "engagementRate": "0.52586206896551724",
-      "avgSessionDurationSec": "168.37983720197045"
+      "sessions": "827",
+      "engagedSessions": "433",
+      "engagementRate": "0.52357920193470375",
+      "avgSessionDurationSec": "166.45645955743649"
     },
     {
       "channel": "Organic Social",
@@ -24,17 +24,17 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": "64",
+      "sessions": "65",
       "engagedSessions": "17",
-      "engagementRate": "0.265625",
-      "avgSessionDurationSec": "92.421629265625"
+      "engagementRate": "0.26153846153846155",
+      "avgSessionDurationSec": "90.999758046153843"
     },
     {
       "channel": "AI Assistant",
-      "sessions": "57",
-      "engagedSessions": "26",
-      "engagementRate": "0.45614035087719296",
-      "avgSessionDurationSec": "72.622485877192986"
+      "sessions": "58",
+      "engagedSessions": "27",
+      "engagementRate": "0.46551724137931033",
+      "avgSessionDurationSec": "71.7960828448276"
     },
     {
       "channel": "Referral",

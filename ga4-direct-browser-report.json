@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-26T12:12:41.286Z",
+  "generatedAt": "2026-12-26T21:26:54.864Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1480",
-      "activeUsers": "1431",
-      "avgSessionDurationSec": "13.411819932432433",
-      "engagedSessions": "142",
-      "engagementRate": "0.095945945945945951"
+      "sessions": "1514",
+      "activeUsers": "1463",
+      "avgSessionDurationSec": "13.251034055482169",
+      "engagedSessions": "146",
+      "engagementRate": "0.0964332892998679"
     },
     {
       "browser": "Safari",
-      "sessions": "64",
-      "activeUsers": "44",
-      "avgSessionDurationSec": "95.511299296875009",
-      "engagedSessions": "19",
-      "engagementRate": "0.296875"
+      "sessions": "66",
+      "activeUsers": "45",
+      "avgSessionDurationSec": "92.891303484848493",
+      "engagedSessions": "20",
+      "engagementRate": "0.30303030303030304"
     },
     {
       "browser": "(not set)",
@@ -29,7 +29,7 @@
       "browser": "Edge",
       "sessions": "22",
       "activeUsers": "17",
-      "avgSessionDurationSec": "330.20855995454548",
+      "avgSessionDurationSec": "330.20855995454542",
       "engagedSessions": "11",
       "engagementRate": "0.5"
     },
@@ -45,7 +45,7 @@
       "browser": "Android Webview",
       "sessions": "17",
       "activeUsers": "17",
-      "avgSessionDurationSec": "2.4387742352941171",
+      "avgSessionDurationSec": "2.438774235294118",
       "engagedSessions": "3",
       "engagementRate": "0.17647058823529413"
     },
@@ -58,20 +58,20 @@
       "engagementRate": "0"
     },
     {
+      "browser": "Samsung Internet",
+      "sessions": "3",
+      "activeUsers": "3",
+      "avgSessionDurationSec": "92.58016666666667",
+      "engagedSessions": "3",
+      "engagementRate": "1"
+    },
+    {
       "browser": "Opera",
       "sessions": "2",
       "activeUsers": "2",
       "avgSessionDurationSec": "11.6732385",
       "engagedSessions": "1",
       "engagementRate": "0.5"
-    },
-    {
-      "browser": "Samsung Internet",
-      "sessions": "2",
-      "activeUsers": "2",
-      "avgSessionDurationSec": "84.636324",
-      "engagedSessions": "2",
-      "engagementRate": "1"
     },
     {
       "browser": "YaBrowser",
