@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-25T22:31:23.001Z",
+  "generatedAt": "2026-12-26T12:12:41.286Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1501",
-      "activeUsers": "1451",
-      "avgSessionDurationSec": "13.473863027981347",
+      "sessions": "1480",
+      "activeUsers": "1431",
+      "avgSessionDurationSec": "13.411819932432433",
       "engagedSessions": "142",
-      "engagementRate": "0.094603597601598935"
+      "engagementRate": "0.095945945945945951"
     },
     {
       "browser": "Safari",
       "sessions": "64",
       "activeUsers": "44",
-      "avgSessionDurationSec": "95.80394975",
-      "engagedSessions": "20",
-      "engagementRate": "0.3125"
+      "avgSessionDurationSec": "95.511299296875009",
+      "engagedSessions": "19",
+      "engagementRate": "0.296875"
     },
     {
       "browser": "(not set)",
@@ -26,28 +26,28 @@
       "engagementRate": "0"
     },
     {
-      "browser": "Firefox",
-      "sessions": "24",
-      "activeUsers": "24",
-      "avgSessionDurationSec": "141.50386645833333",
-      "engagedSessions": "9",
-      "engagementRate": "0.375"
+      "browser": "Edge",
+      "sessions": "22",
+      "activeUsers": "17",
+      "avgSessionDurationSec": "330.20855995454548",
+      "engagedSessions": "11",
+      "engagementRate": "0.5"
     },
     {
-      "browser": "Edge",
-      "sessions": "20",
-      "activeUsers": "16",
-      "avgSessionDurationSec": "363.15960405",
-      "engagedSessions": "11",
-      "engagementRate": "0.55"
+      "browser": "Firefox",
+      "sessions": "21",
+      "activeUsers": "21",
+      "avgSessionDurationSec": "161.49550519047619",
+      "engagedSessions": "9",
+      "engagementRate": "0.42857142857142855"
     },
     {
       "browser": "Android Webview",
-      "sessions": "18",
-      "activeUsers": "18",
-      "avgSessionDurationSec": "2.0094821111111107",
-      "engagedSessions": "2",
-      "engagementRate": "0.1111111111111111"
+      "sessions": "17",
+      "activeUsers": "17",
+      "avgSessionDurationSec": "2.4387742352941171",
+      "engagedSessions": "3",
+      "engagementRate": "0.17647058823529413"
     },
     {
       "browser": "Mozilla Compatible Agent",

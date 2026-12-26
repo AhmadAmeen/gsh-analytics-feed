@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T22:32:12.525Z",
-  "checked": 124,
+  "generatedAt": "2026-12-26T12:13:32.979Z",
+  "checked": 126,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 124,
+  "errors": 126,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -439,6 +439,11 @@
       "category": "error"
     },
     {
+      "url": "https://grand-strategy-hub.com/blog/eu5-supply-attrition-food-guide/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
       "url": "https://grand-strategy-hub.com/blog/eu5-tariffs-guide/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
@@ -545,6 +550,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/history/1492/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/history/black-death/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
