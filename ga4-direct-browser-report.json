@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-27T12:26:15.688Z",
+  "generatedAt": "2026-12-27T21:55:10.206Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1500",
-      "activeUsers": "1449",
-      "avgSessionDurationSec": "13.482062214",
-      "engagedSessions": "148",
-      "engagementRate": "0.098666666666666666"
+      "sessions": "1527",
+      "activeUsers": "1474",
+      "avgSessionDurationSec": "13.849734829076619",
+      "engagedSessions": "153",
+      "engagementRate": "0.10019646365422397"
     },
     {
       "browser": "Safari",
-      "sessions": "67",
-      "activeUsers": "46",
-      "avgSessionDurationSec": "91.50486611940299",
-      "engagedSessions": "20",
-      "engagementRate": "0.29850746268656714"
+      "sessions": "72",
+      "activeUsers": "51",
+      "avgSessionDurationSec": "85.394790555555559",
+      "engagedSessions": "21",
+      "engagementRate": "0.29166666666666669"
     },
     {
       "browser": "(not set)",
@@ -35,11 +35,11 @@
     },
     {
       "browser": "Firefox",
-      "sessions": "21",
-      "activeUsers": "21",
-      "avgSessionDurationSec": "161.49550519047619",
-      "engagedSessions": "9",
-      "engagementRate": "0.42857142857142855"
+      "sessions": "22",
+      "activeUsers": "22",
+      "avgSessionDurationSec": "154.6175905",
+      "engagedSessions": "10",
+      "engagementRate": "0.45454545454545453"
     },
     {
       "browser": "Android Webview",
@@ -51,11 +51,11 @@
     },
     {
       "browser": "Opera",
-      "sessions": "5",
+      "sessions": "6",
       "activeUsers": "3",
-      "avgSessionDurationSec": "4.6692954",
+      "avgSessionDurationSec": "3.8910795",
       "engagedSessions": "1",
-      "engagementRate": "0.2"
+      "engagementRate": "0.16666666666666666"
     },
     {
       "browser": "Mozilla Compatible Agent",
