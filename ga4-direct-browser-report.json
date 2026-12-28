@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-27T21:55:10.206Z",
+  "generatedAt": "2026-12-28T15:15:15.946Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1527",
-      "activeUsers": "1474",
-      "avgSessionDurationSec": "13.849734829076619",
-      "engagedSessions": "153",
-      "engagementRate": "0.10019646365422397"
+      "sessions": "1510",
+      "activeUsers": "1458",
+      "avgSessionDurationSec": "13.619245776158943",
+      "engagedSessions": "150",
+      "engagementRate": "0.099337748344370855"
     },
     {
       "browser": "Safari",
-      "sessions": "72",
-      "activeUsers": "51",
-      "avgSessionDurationSec": "85.394790555555559",
+      "sessions": "71",
+      "activeUsers": "50",
+      "avgSessionDurationSec": "86.5282443943662",
       "engagedSessions": "21",
-      "engagementRate": "0.29166666666666669"
+      "engagementRate": "0.29577464788732394"
     },
     {
       "browser": "(not set)",
@@ -27,27 +27,27 @@
     },
     {
       "browser": "Edge",
-      "sessions": "22",
-      "activeUsers": "17",
-      "avgSessionDurationSec": "330.20855995454542",
-      "engagedSessions": "11",
-      "engagementRate": "0.5"
+      "sessions": "25",
+      "activeUsers": "20",
+      "avgSessionDurationSec": "302.57538316",
+      "engagedSessions": "13",
+      "engagementRate": "0.52"
     },
     {
       "browser": "Firefox",
       "sessions": "22",
       "activeUsers": "22",
-      "avgSessionDurationSec": "154.6175905",
-      "engagedSessions": "10",
-      "engagementRate": "0.45454545454545453"
+      "avgSessionDurationSec": "154.0236790909091",
+      "engagedSessions": "9",
+      "engagementRate": "0.40909090909090912"
     },
     {
       "browser": "Android Webview",
-      "sessions": "17",
-      "activeUsers": "17",
-      "avgSessionDurationSec": "2.438774235294118",
+      "sessions": "16",
+      "activeUsers": "16",
+      "avgSessionDurationSec": "2.5911976250000004",
       "engagedSessions": "3",
-      "engagementRate": "0.17647058823529413"
+      "engagementRate": "0.1875"
     },
     {
       "browser": "Opera",
