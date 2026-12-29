@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T01:32:17.627Z",
-  "checked": 126,
+  "generatedAt": "2026-12-29T14:20:34.189Z",
+  "checked": 128,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 126,
+  "errors": 128,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -55,6 +55,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/ck3-1-21-districts-buildings-guide/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/ck3-best-dynasty-legacies/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
@@ -545,6 +550,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/history/1444/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/history/1453/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
