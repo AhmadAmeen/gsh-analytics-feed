@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-30T13:28:58.954Z",
+  "generatedAt": "2026-12-30T23:18:49.934Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1476",
-      "activeUsers": "1426",
-      "avgSessionDurationSec": "13.538402697831978",
-      "engagedSessions": "144",
-      "engagementRate": "0.0975609756097561"
+      "sessions": "1498",
+      "activeUsers": "1446",
+      "avgSessionDurationSec": "13.94089027236315",
+      "engagedSessions": "147",
+      "engagementRate": "0.098130841121495324"
     },
     {
       "browser": "Safari",
-      "sessions": "76",
+      "sessions": "77",
       "activeUsers": "51",
-      "avgSessionDurationSec": "80.869530565789475",
-      "engagedSessions": "21",
-      "engagementRate": "0.27631578947368424"
+      "avgSessionDurationSec": "98.27321155844156",
+      "engagedSessions": "22",
+      "engagementRate": "0.2857142857142857"
     },
     {
       "browser": "(not set)",
@@ -75,10 +75,10 @@
     },
     {
       "browser": "YaBrowser",
-      "sessions": "1",
-      "activeUsers": "1",
-      "avgSessionDurationSec": "622.770686",
-      "engagedSessions": "1",
+      "sessions": "2",
+      "activeUsers": "2",
+      "avgSessionDurationSec": "633.0233404999999",
+      "engagedSessions": "2",
       "engagementRate": "1"
     }
   ]

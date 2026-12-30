@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T13:29:47.040Z",
-  "checked": 128,
+  "generatedAt": "2026-12-30T23:19:40.083Z",
+  "checked": 129,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 128,
+  "errors": 129,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -465,6 +465,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/eu5-update-1-4-rio-salado/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/eu5-update-1-5-fealty/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
