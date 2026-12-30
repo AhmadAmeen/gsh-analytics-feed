@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-29T23:10:19.233Z",
+  "generatedAt": "2026-12-30T13:28:58.954Z",
   "rows": [
     {
       "browser": "Chrome",
-      "sessions": "1530",
-      "activeUsers": "1481",
-      "avgSessionDurationSec": "13.41819771372549",
-      "engagedSessions": "152",
-      "engagementRate": "0.099346405228758164"
+      "sessions": "1476",
+      "activeUsers": "1426",
+      "avgSessionDurationSec": "13.538402697831978",
+      "engagedSessions": "144",
+      "engagementRate": "0.0975609756097561"
     },
     {
       "browser": "Safari",
-      "sessions": "80",
-      "activeUsers": "55",
-      "avgSessionDurationSec": "83.509055400000008",
-      "engagedSessions": "25",
-      "engagementRate": "0.3125"
+      "sessions": "76",
+      "activeUsers": "51",
+      "avgSessionDurationSec": "80.869530565789475",
+      "engagedSessions": "21",
+      "engagementRate": "0.27631578947368424"
     },
     {
       "browser": "(not set)",
-      "sessions": "52",
-      "activeUsers": "52",
+      "sessions": "51",
+      "activeUsers": "51",
       "avgSessionDurationSec": "0",
       "engagedSessions": "0",
       "engagementRate": "0"
     },
     {
       "browser": "Edge",
-      "sessions": "25",
-      "activeUsers": "20",
-      "avgSessionDurationSec": "288.8660932",
+      "sessions": "24",
+      "activeUsers": "19",
+      "avgSessionDurationSec": "300.90218041666668",
       "engagedSessions": "12",
-      "engagementRate": "0.48"
+      "engagementRate": "0.5"
     },
     {
       "browser": "Firefox",
-      "sessions": "24",
-      "activeUsers": "24",
-      "avgSessionDurationSec": "141.505891875",
-      "engagedSessions": "9",
-      "engagementRate": "0.375"
+      "sessions": "22",
+      "activeUsers": "22",
+      "avgSessionDurationSec": "152.301931",
+      "engagedSessions": "7",
+      "engagementRate": "0.31818181818181818"
     },
     {
       "browser": "Android Webview",
-      "sessions": "16",
-      "activeUsers": "16",
-      "avgSessionDurationSec": "2.5911976250000004",
+      "sessions": "15",
+      "activeUsers": "15",
+      "avgSessionDurationSec": "2.7639441333333337",
       "engagedSessions": "3",
-      "engagementRate": "0.1875"
+      "engagementRate": "0.2"
     },
     {
       "browser": "Opera",
@@ -67,10 +67,10 @@
     },
     {
       "browser": "Samsung Internet",
-      "sessions": "4",
-      "activeUsers": "4",
-      "avgSessionDurationSec": "93.76775925",
-      "engagedSessions": "4",
+      "sessions": "3",
+      "activeUsers": "3",
+      "avgSessionDurationSec": "88.428404333333333",
+      "engagedSessions": "3",
       "engagementRate": "1"
     },
     {
