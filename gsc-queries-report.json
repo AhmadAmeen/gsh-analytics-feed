@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T13:43:47.599Z",
+  "generatedAt": "2026-12-31T23:12:41.208Z",
   "totals": {
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0,
-    "position": 15.25
+    "position": 15.4
   },
   "rowCount": 1,
   "rows": [
@@ -12,9 +12,9 @@
       "query": "site:pages.dev (intitle:node foundation or inurl:node foundation)",
       "page": "https://grand-strategy-hub.pages.dev/blog/eu4-trade-node-map/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 15.25
+      "position": 15.4
     }
   ]
 }
