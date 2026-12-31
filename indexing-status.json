@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T23:19:40.083Z",
-  "checked": 129,
+  "generatedAt": "2026-12-31T13:44:37.253Z",
+  "checked": 130,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 129,
+  "errors": 130,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -570,6 +570,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/history/black-death/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/history/crusades/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
