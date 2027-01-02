@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T23:18:43.600Z",
-  "checked": 130,
+  "generatedAt": "2027-01-02T12:52:36.662Z",
+  "checked": 132,
   "indexed": 0,
   "crawledNotIndexed": 0,
   "discoveredNotIndexed": 0,
   "unknownToGoogle": 0,
   "other": 0,
-  "errors": 130,
+  "errors": 132,
   "rows": [
     {
       "url": "https://grand-strategy-hub.com/",
@@ -240,6 +240,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/blog/eu4-trade-power-merchants-steering/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/blog/eu4-vassal-feeding-annexation/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
@@ -585,6 +590,11 @@
     },
     {
       "url": "https://grand-strategy-hub.com/history/hundred-years-war/",
+      "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
+      "category": "error"
+    },
+    {
+      "url": "https://grand-strategy-hub.com/history/mongols/",
       "status": "ERROR: You do not own this site, or the inspected URL is not part of this property.",
       "category": "error"
     },
